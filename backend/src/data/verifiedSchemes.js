@@ -264,8 +264,8 @@ export const VERIFIED_SCHEMES = [
     level: 'CENTRAL',
     state: null,
     status: 'PUBLISHED',
-    sourceUrl: 'https://www.npscra.nsdl.co.in',
-    applicationUrl: 'https://enps.nsdl.com/eNPS/ApySubRegistration.html',
+    sourceUrl: 'https://apy.nps-proteantech.in',
+    applicationUrl: 'https://enps.nps-proteantech.in',
     verifiedAt: new Date('2026-01-25T00:00:00.000Z'),
     criteria: [
       {

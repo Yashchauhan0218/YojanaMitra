@@ -48,7 +48,7 @@ export default function AdminPage() {
   const [critOperator, setCritOperator] = useState('gte');
   const [critValue, setCritValue] = useState('18');
   const [critLabelEn, setCritLabelEn] = useState('Minimum age 18');
-  const [critLabelHi, setCritLabelHi] = useState('न्यूनतम आयु 18 वर्ष');
+  const [critLabelHi, setCritLabelHi] = useState('à¤¨à¥à¤¯à¥‚à¤¨à¤¤à¤® à¤†à¤¯à¥ 18 à¤µà¤°à¥à¤·');
 
   const loadAdminData = async () => {
     setStatusMessage(null);
@@ -145,21 +145,21 @@ export default function AdminPage() {
   };
 
   return (
-    <div className="bg-[#F7F5EF] min-h-screen py-8 sm:py-12 text-[#202923]">
+    <div className="bg-civic-ivory min-h-screen py-8 sm:py-12 text-civic-text">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Toolbar */}
-        <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 mb-8 shadow-xs flex flex-wrap items-center justify-between gap-4">
+        <div className="bg-white rounded-xl border border-civic-border p-5 mb-8 shadow-xs flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-[#173F35] text-white flex items-center justify-center shadow-xs">
-              <Landmark className="w-5 h-5 text-[#D99A42]" />
+            <div className="w-10 h-10 rounded-lg bg-civic-forest text-white flex items-center justify-center shadow-xs">
+              <Landmark className="w-5 h-5 text-civic-saffron" />
             </div>
             <div>
-              <h1 className="text-lg font-bold text-[#202923] tracking-tight">
-                {isHi ? 'प्रशासन एवं योजना प्रबंधन' : 'Civic Admin & Scheme Management'}
+              <h1 className="text-lg font-bold text-civic-text tracking-tight">
+                {isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤à¤µà¤‚ à¤¯à¥‹à¤œà¤¨à¤¾ à¤ªà¥à¤°à¤¬à¤‚à¤§à¤¨' : 'Civic Admin & Scheme Management'}
               </h1>
-              <p className="text-xs text-[#69756D]">
+              <p className="text-xs text-civic-muted">
                 {isHi
-                  ? 'सरकारी योजनाओं का प्रकाशन, संपादन एवं ऑडिट ट्रेल'
+                  ? 'à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¤¾ à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨, à¤¸à¤‚à¤ªà¤¾à¤¦à¤¨ à¤à¤µà¤‚ à¤‘à¤¡à¤¿à¤Ÿ à¤Ÿà¥à¤°à¥‡à¤²'
                   : 'Authenticated public record governance & deterministic criteria'}
               </p>
             </div>
@@ -169,16 +169,16 @@ export default function AdminPage() {
             <div className="flex items-center gap-2">
               <button
                 onClick={() => setShowAddModal(true)}
-                className="px-3.5 py-2 bg-[#173F35] hover:bg-[#2F6B52] text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer shadow-xs"
+                className="px-3.5 py-2 bg-civic-forest hover:bg-civic-green text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer shadow-xs"
               >
                 <PlusCircle className="w-3.5 h-3.5" />
-                <span>{isHi ? 'नई योजना जोड़ें' : 'Add Scheme'}</span>
+                <span>{isHi ? 'à¤¨à¤ˆ à¤¯à¥‹à¤œà¤¨à¤¾ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚' : 'Add Scheme'}</span>
               </button>
               <button
                 onClick={handleLogout}
-                className="px-3 py-2 border border-[#E3E7E1] bg-[#FFFFFF] hover:bg-[#FCEEEE] hover:text-[#8E3030] text-[#202923] rounded-lg text-xs font-semibold transition cursor-pointer"
+                className="px-3 py-2 border border-civic-border bg-white hover:bg-[#FCEEEE] hover:text-[#8E3030] text-civic-text rounded-lg text-xs font-semibold transition cursor-pointer"
               >
-                {isHi ? 'लॉगआउट' : 'Log Out'}
+                {isHi ? 'à¤²à¥‰à¤—à¤†à¤‰à¤Ÿ' : 'Log Out'}
               </button>
             </div>
           )}
@@ -193,16 +193,16 @@ export default function AdminPage() {
 
         {/* Authentication Wall if not logged in */}
         {!isAuthenticated ? (
-          <div className="max-w-md mx-auto bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-8 shadow-xs text-center">
-            <div className="w-10 h-10 rounded-lg bg-[#E8F0E8] text-[#173F35] flex items-center justify-center mx-auto mb-4 border border-[#E3E7E1]">
+          <div className="max-w-md mx-auto bg-white rounded-xl border border-civic-border p-8 shadow-xs text-center">
+            <div className="w-10 h-10 rounded-lg bg-civic-sage text-civic-forest flex items-center justify-center mx-auto mb-4 border border-civic-border">
               <Lock className="w-5 h-5" />
             </div>
-            <h2 className="text-base font-bold text-[#202923] mb-1">
-              {isHi ? 'प्रशासन प्रमाणीकरण आवश्यक' : 'Admin Authorization Required'}
+            <h2 className="text-base font-bold text-civic-text mb-1">
+              {isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤†à¤µà¤¶à¥à¤¯à¤•' : 'Admin Authorization Required'}
             </h2>
-            <p className="text-xs text-[#69756D] mb-5 leading-relaxed">
+            <p className="text-xs text-civic-muted mb-5 leading-relaxed">
               {isHi
-                ? 'योजनाओं के प्रकाशन और संशोधन के लिए बैकएंड ADMIN_API_KEY दर्ज करें।'
+                ? 'à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¥‡ à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨ à¤”à¤° à¤¸à¤‚à¤¶à¥‹à¤§à¤¨ à¤•à¥‡ à¤²à¤¿à¤ à¤¬à¥ˆà¤•à¤à¤‚à¤¡ ADMIN_API_KEY à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚à¥¤'
                 : 'Enter your server ADMIN_API_KEY to unlock scheme management operations.'}
             </p>
 
@@ -213,7 +213,7 @@ export default function AdminPage() {
                   value={adminKey}
                   onChange={(e) => setAdminKey(e.target.value)}
                   placeholder="Enter ADMIN_API_KEY..."
-                  className="w-full px-3.5 py-2.5 rounded-lg border border-[#E3E7E1] text-xs focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF]"
+                  className="w-full px-3.5 py-2.5 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white"
                 />
               </div>
 
@@ -221,33 +221,33 @@ export default function AdminPage() {
 
               <button
                 type="submit"
-                className="w-full py-2.5 bg-[#173F35] hover:bg-[#2F6B52] text-white font-semibold rounded-lg text-xs transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
+                className="w-full py-2.5 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
               >
                 <KeyRound className="w-3.5 h-3.5" />
-                <span>{isHi ? 'सत्यापित करें एवं प्रवेश करें' : 'Authorize & Enter'}</span>
+                <span>{isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤•à¤°à¥‡à¤‚ à¤à¤µà¤‚ à¤ªà¥à¤°à¤µà¥‡à¤¶ à¤•à¤°à¥‡à¤‚' : 'Authorize & Enter'}</span>
               </button>
             </form>
           </div>
         ) : (
           <div className="space-y-6">
             {/* Schemes Management Table (Minimal Fintech table) */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] overflow-hidden shadow-xs">
-              <div className="p-4 sm:p-5 border-b border-[#E3E7E1] flex items-center justify-between">
-                <h2 className="font-bold text-[#202923] text-sm">
-                  {isHi ? 'पंजीकृत योजनाएं (प्रकाशन स्थिति)' : 'Registered Schemes (Publishing Status)'}
+            <div className="bg-white rounded-xl border border-civic-border overflow-hidden shadow-xs">
+              <div className="p-4 sm:p-5 border-b border-civic-border flex items-center justify-between">
+                <h2 className="font-bold text-civic-text text-sm">
+                  {isHi ? 'à¤ªà¤‚à¤œà¥€à¤•à¥ƒà¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ (à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨ à¤¸à¥à¤¥à¤¿à¤¤à¤¿)' : 'Registered Schemes (Publishing Status)'}
                 </h2>
                 <button
                   onClick={loadAdminData}
-                  className="text-xs text-[#173F35] hover:underline flex items-center gap-1 font-semibold cursor-pointer"
+                  className="text-xs text-civic-forest hover:underline flex items-center gap-1 font-semibold cursor-pointer"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
-                  <span>{isHi ? 'ताज़ा करें' : 'Refresh'}</span>
+                  <span>{isHi ? 'à¤¤à¤¾à¤œà¤¼à¤¾ à¤•à¤°à¥‡à¤‚' : 'Refresh'}</span>
                 </button>
               </div>
 
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs">
-                  <thead className="bg-[#F7F5EF] text-[#69756D] uppercase font-semibold border-b border-[#E3E7E1]">
+                  <thead className="bg-civic-ivory text-civic-muted uppercase font-semibold border-b border-civic-border">
                     <tr>
                       <th className="px-4 py-2.5">Code / Name</th>
                       <th className="px-4 py-2.5">Category</th>
@@ -256,15 +256,15 @@ export default function AdminPage() {
                       <th className="px-4 py-2.5 text-right">Actions</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#E3E7E1]">
+                  <tbody className="divide-y divide-civic-border">
                     {schemes.map((s) => (
-                      <tr key={s.id} className="hover:bg-[#F7F5EF]/50 transition">
+                      <tr key={s.id} className="hover:bg-civic-ivory/50 transition">
                         <td className="px-4 py-3">
-                          <span className="font-bold text-[#202923] block font-mono">{s.code}</span>
-                          <span className="text-[#69756D] line-clamp-1">{s.titleEn}</span>
+                          <span className="font-bold text-civic-text block font-mono">{s.code}</span>
+                          <span className="text-civic-muted line-clamp-1">{s.titleEn}</span>
                         </td>
-                        <td className="px-4 py-3 text-[#202923]">{s.category}</td>
-                        <td className="px-4 py-3 text-[#69756D] font-medium">
+                        <td className="px-4 py-3 text-civic-text">{s.category}</td>
+                        <td className="px-4 py-3 text-civic-muted font-medium">
                           {s.criteria?.length || 0} rules
                         </td>
                         <td className="px-4 py-3">
@@ -274,7 +274,7 @@ export default function AdminPage() {
                                 ? 'bg-[#EAF4EE] text-[#1B6A47] border-[#C8E6D3]'
                                 : s.status === 'DRAFT'
                                 ? 'bg-[#FCF5E8] text-[#9E6714] border-[#F5DFB5]'
-                                : 'bg-[#F7F5EF] text-[#69756D] border-[#E3E7E1]'
+                                : 'bg-civic-ivory text-civic-muted border-civic-border'
                             }`}
                           >
                             {s.status}
@@ -300,7 +300,7 @@ export default function AdminPage() {
                           {s.status !== 'ARCHIVED' && (
                             <button
                               onClick={() => handleStatusChange(s.id, 'ARCHIVED')}
-                              className="px-2.5 py-1 bg-[#F7F5EF] text-[#69756D] hover:bg-[#E8F0E8] rounded-md font-semibold transition cursor-pointer"
+                              className="px-2.5 py-1 bg-civic-ivory text-civic-muted hover:bg-civic-sage rounded-md font-semibold transition cursor-pointer"
                             >
                               Archive
                             </button>
@@ -314,27 +314,27 @@ export default function AdminPage() {
             </div>
 
             {/* Audit Logs Box */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 shadow-xs">
-              <h2 className="font-bold text-[#202923] text-sm mb-3 flex items-center gap-2">
-                <Clock className="w-4 h-4 text-[#2F6B52]" />
-                <span>{isHi ? 'प्रशासन ऑडिट लॉग्स' : 'Administrative Audit Logs'}</span>
+            <div className="bg-white rounded-xl border border-civic-border p-5 shadow-xs">
+              <h2 className="font-bold text-civic-text text-sm mb-3 flex items-center gap-2">
+                <Clock className="w-4 h-4 text-civic-green" />
+                <span>{isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤‘à¤¡à¤¿à¤Ÿ à¤²à¥‰à¤—à¥à¤¸' : 'Administrative Audit Logs'}</span>
               </h2>
 
               {auditLogs.length === 0 ? (
-                <div className="text-xs text-[#69756D] italic p-4 text-center bg-[#F7F5EF]/60 rounded-lg border border-[#E3E7E1]">
-                  {isHi ? 'अभी तक कोई ऑडिट लॉग रिकॉर्ड नहीं हुआ है।' : 'No audit records logged yet.'}
+                <div className="text-xs text-civic-muted italic p-4 text-center bg-civic-ivory/60 rounded-lg border border-civic-border">
+                  {isHi ? 'à¤…à¤­à¥€ à¤¤à¤• à¤•à¥‹à¤ˆ à¤‘à¤¡à¤¿à¤Ÿ à¤²à¥‰à¤— à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥à¤† à¤¹à¥ˆà¥¤' : 'No audit records logged yet.'}
                 </div>
               ) : (
-                <div className="divide-y divide-[#E3E7E1] text-xs">
+                <div className="divide-y divide-civic-border text-xs">
                   {auditLogs.map((log) => (
                     <div key={log.id} className="py-2.5 flex items-center justify-between">
                       <div>
-                        <span className="font-semibold text-[#202923] mr-2">{log.adminAction}</span>
-                        <span className="text-[#69756D] font-mono text-[11px]">
+                        <span className="font-semibold text-civic-text mr-2">{log.adminAction}</span>
+                        <span className="text-civic-muted font-mono text-[11px]">
                           {log.entityType} ({JSON.stringify(log.metadata)})
                         </span>
                       </div>
-                      <span className="text-[#69756D] text-[11px]">
+                      <span className="text-civic-muted text-[11px]">
                         {new Date(log.timestamp).toLocaleString()}
                       </span>
                     </div>
@@ -348,38 +348,38 @@ export default function AdminPage() {
         {/* Modal: Create Scheme */}
         {showAddModal && (
           <div className="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4">
-            <div className="bg-[#FFFFFF] rounded-xl max-w-2xl w-full p-6 max-h-[90vh] overflow-y-auto shadow-lg border border-[#E3E7E1]">
-              <div className="flex items-center justify-between mb-4 border-b border-[#E3E7E1] pb-3">
-                <h3 className="text-base font-bold text-[#202923]">
-                  {isHi ? 'नई योजना जोड़ें (सत्यापित विवरण)' : 'Add Verified Government Scheme'}
+            <div className="bg-white rounded-xl max-w-2xl w-full p-6 max-h-[90vh] overflow-y-auto shadow-lg border border-civic-border">
+              <div className="flex items-center justify-between mb-4 border-b border-civic-border pb-3">
+                <h3 className="text-base font-bold text-civic-text">
+                  {isHi ? 'à¤¨à¤ˆ à¤¯à¥‹à¤œà¤¨à¤¾ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚ (à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤µà¤¿à¤µà¤°à¤£)' : 'Add Verified Government Scheme'}
                 </h3>
                 <button
                   onClick={() => setShowAddModal(false)}
-                  className="text-[#69756D] hover:text-[#202923] text-xs font-bold"
+                  className="text-civic-muted hover:text-civic-text text-xs font-bold"
                 >
-                  ✕
+                  âœ•
                 </button>
               </div>
 
               <form onSubmit={handleCreateScheme} className="space-y-3.5 text-xs">
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Scheme Code</label>
+                    <label className="block font-semibold text-civic-text mb-1">Scheme Code</label>
                     <input
                       type="text"
                       required
                       value={newCode}
                       onChange={(e) => setNewCode(e.target.value)}
                       placeholder="e.g. PM-AWAS-GRAMIN"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Category</label>
+                    <label className="block font-semibold text-civic-text mb-1">Category</label>
                     <select
                       value={newCategory}
                       onChange={(e) => setNewCategory(e.target.value)}
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     >
                       <option value="Agriculture">Agriculture</option>
                       <option value="Healthcare">Healthcare</option>
@@ -393,117 +393,117 @@ export default function AdminPage() {
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Title (English)</label>
+                    <label className="block font-semibold text-civic-text mb-1">Title (English)</label>
                     <input
                       type="text"
                       required
                       value={newTitleEn}
                       onChange={(e) => setNewTitleEn(e.target.value)}
                       placeholder="e.g. Pradhan Mantri Awas Yojana"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Title (Hindi)</label>
+                    <label className="block font-semibold text-civic-text mb-1">Title (Hindi)</label>
                     <input
                       type="text"
                       required
                       value={newTitleHi}
                       onChange={(e) => setNewTitleHi(e.target.value)}
-                      placeholder="e.g. प्रधानमंत्री आवास योजना"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      placeholder="e.g. à¤ªà¥à¤°à¤§à¤¾à¤¨à¤®à¤‚à¤¤à¥à¤°à¥€ à¤†à¤µà¤¾à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block font-semibold text-[#202923] mb-1">Summary (English)</label>
+                  <label className="block font-semibold text-civic-text mb-1">Summary (English)</label>
                   <textarea
                     required
                     rows={2}
                     value={newSummaryEn}
                     onChange={(e) => setNewSummaryEn(e.target.value)}
                     placeholder="Clear English summary..."
-                    className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                    className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                   />
                 </div>
 
                 <div>
-                  <label className="block font-semibold text-[#202923] mb-1">Summary (Hindi)</label>
+                  <label className="block font-semibold text-civic-text mb-1">Summary (Hindi)</label>
                   <textarea
                     required
                     rows={2}
                     value={newSummaryHi}
                     onChange={(e) => setNewSummaryHi(e.target.value)}
-                    placeholder="सरल हिंदी सारांश..."
-                    className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                    placeholder="à¤¸à¤°à¤² à¤¹à¤¿à¤‚à¤¦à¥€ à¤¸à¤¾à¤°à¤¾à¤‚à¤¶..."
+                    className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                   />
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Benefits (English)</label>
+                    <label className="block font-semibold text-civic-text mb-1">Benefits (English)</label>
                     <input
                       type="text"
                       required
                       value={newBenefitsEn}
                       onChange={(e) => setNewBenefitsEn(e.target.value)}
-                      placeholder="e.g. ₹1,20,000 for housing construction"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      placeholder="e.g. â‚¹1,20,000 for housing construction"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Benefits (Hindi)</label>
+                    <label className="block font-semibold text-civic-text mb-1">Benefits (Hindi)</label>
                     <input
                       type="text"
                       required
                       value={newBenefitsHi}
                       onChange={(e) => setNewBenefitsHi(e.target.value)}
-                      placeholder="e.g. आवास निर्माण हेतु ₹1,20,000"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      placeholder="e.g. à¤†à¤µà¤¾à¤¸ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£ à¤¹à¥‡à¤¤à¥ â‚¹1,20,000"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Official Source URL</label>
+                    <label className="block font-semibold text-civic-text mb-1">Official Source URL</label>
                     <input
                       type="url"
                       required
                       value={newSourceUrl}
                       onChange={(e) => setNewSourceUrl(e.target.value)}
                       placeholder="https://pmayg.nic.in"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                   <div>
-                    <label className="block font-semibold text-[#202923] mb-1">Application URL (optional)</label>
+                    <label className="block font-semibold text-civic-text mb-1">Application URL (optional)</label>
                     <input
                       type="url"
                       value={newApplicationUrl}
                       onChange={(e) => setNewApplicationUrl(e.target.value)}
                       placeholder="https://pmayg.nic.in/apply"
-                      className="w-full p-2 border border-[#E3E7E1] rounded-lg bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35]"
+                      className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
                 </div>
 
                 {/* Primary Criterion Builder */}
-                <div className="p-3 bg-[#F7F5EF] rounded-lg border border-[#E3E7E1]">
-                  <span className="font-bold text-[#202923] block mb-2">Initial Rule Criterion</span>
+                <div className="p-3 bg-civic-ivory rounded-lg border border-civic-border">
+                  <span className="font-bold text-civic-text block mb-2">Initial Rule Criterion</span>
                   <div className="grid grid-cols-3 gap-2 mb-2">
                     <input
                       type="text"
                       value={critField}
                       onChange={(e) => setCritField(e.target.value)}
                       placeholder="field (age, income)"
-                      className="p-1.5 border border-[#E3E7E1] rounded bg-white text-xs"
+                      className="p-1.5 border border-civic-border rounded bg-white text-xs"
                     />
                     <select
                       value={critOperator}
                       onChange={(e) => setCritOperator(e.target.value)}
-                      className="p-1.5 border border-[#E3E7E1] rounded bg-white text-xs"
+                      className="p-1.5 border border-civic-border rounded bg-white text-xs"
                     >
                       <option value="gte">gte (&gt;=)</option>
                       <option value="lte">lte (&lt;=)</option>
@@ -515,7 +515,7 @@ export default function AdminPage() {
                       value={critValue}
                       onChange={(e) => setCritValue(e.target.value)}
                       placeholder="value"
-                      className="p-1.5 border border-[#E3E7E1] rounded bg-white text-xs"
+                      className="p-1.5 border border-civic-border rounded bg-white text-xs"
                     />
                   </div>
                   <div className="grid grid-cols-2 gap-2">
@@ -524,14 +524,14 @@ export default function AdminPage() {
                       value={critLabelEn}
                       onChange={(e) => setCritLabelEn(e.target.value)}
                       placeholder="Criterion Label (English)"
-                      className="p-1.5 border border-[#E3E7E1] rounded bg-white text-xs"
+                      className="p-1.5 border border-civic-border rounded bg-white text-xs"
                     />
                     <input
                       type="text"
                       value={critLabelHi}
                       onChange={(e) => setCritLabelHi(e.target.value)}
                       placeholder="Criterion Label (Hindi)"
-                      className="p-1.5 border border-[#E3E7E1] rounded bg-white text-xs"
+                      className="p-1.5 border border-civic-border rounded bg-white text-xs"
                     />
                   </div>
                 </div>
@@ -540,13 +540,13 @@ export default function AdminPage() {
                   <button
                     type="button"
                     onClick={() => setShowAddModal(false)}
-                    className="px-3.5 py-1.5 border border-[#E3E7E1] rounded-lg text-[#69756D] hover:bg-[#F7F5EF]"
+                    className="px-3.5 py-1.5 border border-civic-border rounded-lg text-civic-muted hover:bg-civic-ivory"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
-                    className="px-4 py-1.5 bg-[#173F35] hover:bg-[#2F6B52] text-white font-semibold rounded-lg shadow-xs"
+                    className="px-4 py-1.5 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg shadow-xs"
                   >
                     Save & Publish
                   </button>

@@ -85,40 +85,40 @@ function SchemesContent() {
   };
 
   return (
-    <div className="bg-[#F7F5EF] min-h-screen py-8 sm:py-12 text-[#202923]">
+    <div className="bg-civic-ivory min-h-screen py-8 sm:py-12 text-civic-text">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Editorial Page Header */}
         <div className="mb-8">
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-[#E8F0E8] text-[#173F35] border border-[#E3E7E1] mb-2.5">
-            <Landmark className="w-3.5 h-3.5 text-[#2F6B52]" />
-            <span>{isHi ? 'प्रमाणित सरकारी डेटाबेस' : 'Verified Welfare Directory'}</span>
+          <div className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-civic-sage text-civic-forest border border-civic-border mb-2.5">
+            <Landmark className="w-3.5 h-3.5 text-civic-green" />
+            <span>{isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¡à¥‡à¤Ÿà¤¾à¤¬à¥‡à¤¸' : 'Verified Welfare Directory'}</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#202923] tracking-tight">
-            {isHi ? 'सरकारी योजना निर्देशिका' : 'Government Welfare Schemes Directory'}
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-civic-text tracking-tight">
+            {isHi ? 'à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤•à¤¾' : 'Government Welfare Schemes Directory'}
           </h1>
-          <p className="text-xs sm:text-sm text-[#69756D] mt-1.5 max-w-2xl font-normal leading-relaxed">
+          <p className="text-xs sm:text-sm text-civic-muted mt-1.5 max-w-2xl font-normal leading-relaxed">
             {isHi
-              ? 'केंद्र एवं राज्य सरकारों की सभी सत्यापित योजनाओं का अन्वेषण करें। पारदर्शी पात्रता नियम व आधिकारिक सरकारी पोर्टल।'
+              ? 'à¤•à¥‡à¤‚à¤¦à¥à¤° à¤à¤µà¤‚ à¤°à¤¾à¤œà¥à¤¯ à¤¸à¤°à¤•à¤¾à¤°à¥‹à¤‚ à¤•à¥€ à¤¸à¤­à¥€ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¤¾ à¤…à¤¨à¥à¤µà¥‡à¤·à¤£ à¤•à¤°à¥‡à¤‚à¥¤ à¤ªà¤¾à¤°à¤¦à¤°à¥à¤¶à¥€ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤¯à¤® à¤µ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤²à¥¤'
               : 'Explore verified welfare schemes across sectors with deterministic criteria and official government application links.'}
           </p>
         </div>
 
         {/* Minimal Fintech Filter Bar */}
-        <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-3.5 sm:p-4 mb-6 shadow-xs">
+        <div className="bg-white rounded-xl border border-civic-border p-3.5 sm:p-4 mb-6 shadow-xs">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
             {/* Search Input (5 Cols) */}
             <div className="md:col-span-5 relative">
-              <Search className="w-4 h-4 text-[#69756D] absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Search className="w-4 h-4 text-civic-muted absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={
                   isHi
-                    ? 'योजना खोजें (उदा: किसान, आवास, पेंशन)...'
+                    ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤–à¥‹à¤œà¥‡à¤‚ (à¤‰à¤¦à¤¾: à¤•à¤¿à¤¸à¤¾à¤¨, à¤†à¤µà¤¾à¤¸, à¤ªà¥‡à¤‚à¤¶à¤¨)...'
                     : 'Search by scheme name, code, or keyword...'
                 }
-                className="w-full pl-9 pr-3 py-2 rounded-lg border border-[#E3E7E1] text-xs sm:text-sm focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] transition"
+                className="w-full pl-9 pr-3 py-2 rounded-lg border border-civic-border text-xs sm:text-sm focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white transition"
               />
             </div>
 
@@ -127,13 +127,13 @@ function SchemesContent() {
               <select
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs sm:text-sm focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] text-[#202923] font-medium transition"
+                className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs sm:text-sm focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text font-medium transition"
               >
                 {categories.map((cat) => (
                   <option key={cat} value={cat}>
                     {cat === 'All'
                       ? isHi
-                        ? 'सभी श्रेणियां (All Categories)'
+                        ? 'à¤¸à¤­à¥€ à¤¶à¥à¤°à¥‡à¤£à¤¿à¤¯à¤¾à¤‚ (All Categories)'
                         : 'All Categories'
                       : cat}
                   </option>
@@ -146,9 +146,9 @@ function SchemesContent() {
               <select
                 value={selectedState}
                 onChange={(e) => setSelectedState(e.target.value)}
-                className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs sm:text-sm focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] text-[#202923] font-medium transition"
+                className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs sm:text-sm focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text font-medium transition"
               >
-                <option value="">{isHi ? 'सभी राज्य' : 'All States'}</option>
+                <option value="">{isHi ? 'à¤¸à¤­à¥€ à¤°à¤¾à¤œà¥à¤¯' : 'All States'}</option>
                 {indianStates.map((s) => (
                   <option key={s} value={s}>
                     {s}
@@ -161,31 +161,31 @@ function SchemesContent() {
             <div className="md:col-span-1 flex items-center">
               <button
                 onClick={resetFilters}
-                title={isHi ? 'फ़िल्टर हटाएं' : 'Reset Filters'}
-                className="w-full h-full min-h-[38px] px-2 py-2 border border-[#E3E7E1] bg-[#F7F5EF] hover:bg-[#E8F0E8] text-[#202923] rounded-lg text-xs font-semibold flex items-center justify-center gap-1 transition cursor-pointer"
+                title={isHi ? 'à¤«à¤¼à¤¿à¤²à¥à¤Ÿà¤° à¤¹à¤Ÿà¤¾à¤à¤‚' : 'Reset Filters'}
+                className="w-full h-full min-h-[38px] px-2 py-2 border border-civic-border bg-civic-ivory hover:bg-civic-sage text-civic-text rounded-lg text-xs font-semibold flex items-center justify-center gap-1 transition cursor-pointer"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span className="md:hidden">{isHi ? 'रीसेट' : 'Reset'}</span>
+                <span className="md:hidden">{isHi ? 'à¤°à¥€à¤¸à¥‡à¤Ÿ' : 'Reset'}</span>
               </button>
             </div>
           </div>
         </div>
 
         {/* Results Counter and Active Filter Pills */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-6 text-xs text-[#69756D]">
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-6 text-xs text-civic-muted">
           <div className="flex items-center gap-2">
-            <span className="font-semibold text-[#202923]">
+            <span className="font-semibold text-civic-text">
               {isLoading ? (
-                isHi ? 'खोज जारी है...' : 'Searching...'
+                isHi ? 'à¤–à¥‹à¤œ à¤œà¤¾à¤°à¥€ à¤¹à¥ˆ...' : 'Searching...'
               ) : (
                 isHi
-                  ? `${totalCount} प्रमाणित योजनाएं उपलब्ध हैं`
+                  ? `${totalCount} à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¹à¥ˆà¤‚`
                   : `Showing ${totalCount} verified schemes`
               )}
             </span>
             {(search || selectedCategory !== 'All' || selectedState) && (
-              <span className="px-2 py-0.5 rounded-md bg-[#E8F0E8] text-[#173F35] font-semibold">
-                {isHi ? 'फ़िल्टर लागू' : 'Filtered'}
+              <span className="px-2 py-0.5 rounded-md bg-civic-sage text-civic-forest font-semibold">
+                {isHi ? 'à¤«à¤¼à¤¿à¤²à¥à¤Ÿà¤° à¤²à¤¾à¤—à¥‚' : 'Filtered'}
               </span>
             )}
           </div>
@@ -193,9 +193,9 @@ function SchemesContent() {
           {(search || selectedCategory !== 'All' || selectedState) && (
             <button
               onClick={resetFilters}
-              className="text-xs font-semibold text-[#173F35] hover:underline cursor-pointer"
+              className="text-xs font-semibold text-civic-forest hover:underline cursor-pointer"
             >
-              {isHi ? 'सभी फ़िल्टर साफ़ करें' : 'Clear all filters'}
+              {isHi ? 'à¤¸à¤­à¥€ à¤«à¤¼à¤¿à¤²à¥à¤Ÿà¤° à¤¸à¤¾à¤«à¤¼ à¤•à¤°à¥‡à¤‚' : 'Clear all filters'}
             </button>
           )}
         </div>
@@ -206,26 +206,26 @@ function SchemesContent() {
             {[1, 2, 3, 4, 5, 6].map((n) => (
               <div
                 key={n}
-                className="h-72 rounded-xl bg-[#FFFFFF] border border-[#E3E7E1] animate-pulse p-5"
+                className="h-72 rounded-xl bg-white border border-civic-border animate-pulse p-5"
               />
             ))}
           </div>
         ) : schemes.length === 0 ? (
-          <div className="text-center py-16 bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-8 max-w-lg mx-auto">
-            <SlidersHorizontal className="w-10 h-10 text-[#69756D] mx-auto mb-3" />
-            <h3 className="text-base font-bold text-[#202923] mb-1">
-              {isHi ? 'कोई योजना नहीं मिली' : 'No matching schemes found'}
+          <div className="text-center py-16 bg-white rounded-xl border border-civic-border p-8 max-w-lg mx-auto">
+            <SlidersHorizontal className="w-10 h-10 text-civic-muted mx-auto mb-3" />
+            <h3 className="text-base font-bold text-civic-text mb-1">
+              {isHi ? 'à¤•à¥‹à¤ˆ à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¥€' : 'No matching schemes found'}
             </h3>
-            <p className="text-xs text-[#69756D] mb-4">
+            <p className="text-xs text-civic-muted mb-4">
               {isHi
-                ? 'कृपया अपने खोज शब्दों या फ़िल्टर को बदलकर पुनः प्रयास करें।'
+                ? 'à¤•à¥ƒà¤ªà¤¯à¤¾ à¤…à¤ªà¤¨à¥‡ à¤–à¥‹à¤œ à¤¶à¤¬à¥à¤¦à¥‹à¤‚ à¤¯à¤¾ à¤«à¤¼à¤¿à¤²à¥à¤Ÿà¤° à¤•à¥‹ à¤¬à¤¦à¤²à¤•à¤° à¤ªà¥à¤¨à¤ƒ à¤ªà¥à¤°à¤¯à¤¾à¤¸ à¤•à¤°à¥‡à¤‚à¥¤'
                 : 'Try adjusting your search query, selecting another category, or clearing state filters.'}
             </p>
             <button
               onClick={resetFilters}
-              className="px-4 py-2 bg-[#173F35] hover:bg-[#2F6B52] text-[#FFFFFF] font-semibold rounded-lg text-xs transition cursor-pointer"
+              className="px-4 py-2 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition cursor-pointer"
             >
-              {isHi ? 'सभी योजनाएं देखें' : 'View all schemes'}
+              {isHi ? 'à¤¸à¤­à¥€ à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ à¤¦à¥‡à¤–à¥‡à¤‚' : 'View all schemes'}
             </button>
           </div>
         ) : (
@@ -242,7 +242,7 @@ function SchemesContent() {
 
 export default function SchemesPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#F7F5EF] p-8 text-center text-xs text-[#69756D]">Loading...</div>}>
+    <Suspense fallback={<div className="min-h-screen bg-civic-ivory p-8 text-center text-xs text-civic-muted">Loading...</div>}>
       <SchemesContent />
     </Suspense>
   );

@@ -113,11 +113,11 @@ export default function SchemeDetailPage() {
 
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-[#F7F5EF] flex items-center justify-center p-6 text-center">
+      <div className="min-h-screen bg-civic-ivory flex items-center justify-center p-6 text-center">
         <div className="space-y-3">
-          <div className="w-8 h-8 border-2 border-[#173F35] border-t-transparent rounded-full animate-spin mx-auto" />
-          <p className="text-xs text-[#69756D] font-medium">
-            {isHi ? 'प्रमाणित योजना का विवरण लोड हो रहा है...' : 'Loading verified scheme details...'}
+          <div className="w-8 h-8 border-2 border-civic-forest border-t-transparent rounded-full animate-spin mx-auto" />
+          <p className="text-xs text-civic-muted font-medium">
+            {isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¤¾ à¤µà¤¿à¤µà¤°à¤£ à¤²à¥‹à¤¡ à¤¹à¥‹ à¤°à¤¹à¤¾ à¤¹à¥ˆ...' : 'Loading verified scheme details...'}
           </p>
         </div>
       </div>
@@ -126,18 +126,18 @@ export default function SchemeDetailPage() {
 
   if (error || !scheme) {
     return (
-      <div className="min-h-screen bg-[#F7F5EF] flex items-center justify-center p-6 text-center">
-        <div className="bg-[#FFFFFF] border border-[#E3E7E1] rounded-xl p-8 max-w-md w-full shadow-xs">
+      <div className="min-h-screen bg-civic-ivory flex items-center justify-center p-6 text-center">
+        <div className="bg-white border border-civic-border rounded-xl p-8 max-w-md w-full shadow-xs">
           <XCircle className="w-10 h-10 text-[#8E3030] mx-auto mb-3" />
-          <h2 className="text-lg font-bold text-[#202923] mb-1">
-            {isHi ? 'योजना नहीं मिली' : 'Scheme Not Found'}
+          <h2 className="text-lg font-bold text-civic-text mb-1">
+            {isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¥€' : 'Scheme Not Found'}
           </h2>
-          <p className="text-xs text-[#69756D] mb-5">{error || 'Requested scheme does not exist.'}</p>
+          <p className="text-xs text-civic-muted mb-5">{error || 'Requested scheme does not exist.'}</p>
           <Link
             to="/schemes"
-            className="inline-flex px-4 py-2 bg-[#173F35] hover:bg-[#2F6B52] text-[#FFFFFF] font-semibold rounded-lg text-xs transition"
+            className="inline-flex px-4 py-2 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition"
           >
-            {isHi ? 'योजना निर्देशिका पर वापस जाएं' : 'Back to Directory'}
+            {isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤•à¤¾ à¤ªà¤° à¤µà¤¾à¤ªà¤¸ à¤œà¤¾à¤à¤‚' : 'Back to Directory'}
           </Link>
         </div>
       </div>
@@ -151,58 +151,58 @@ export default function SchemeDetailPage() {
   const benefits = isHi ? scheme.benefitsHi : scheme.benefitsEn;
 
   return (
-    <div className="bg-[#F7F5EF] min-h-screen py-8 sm:py-12 text-[#202923]">
+    <div className="bg-civic-ivory min-h-screen py-8 sm:py-12 text-civic-text">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb Back Link */}
         <Link
           to="/schemes"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#173F35] hover:text-[#2F6B52] mb-5 transition"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-civic-forest hover:text-civic-green mb-5 transition"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>{isHi ? 'योजना निर्देशिका पर वापस' : 'Back to Directory'}</span>
+          <span>{isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤•à¤¾ à¤ªà¤° à¤µà¤¾à¤ªà¤¸' : 'Back to Directory'}</span>
         </Link>
 
         {/* Scheme Header Card (Civic Editorial Authority Card) */}
-        <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-6 sm:p-8 mb-8 shadow-xs">
+        <div className="bg-white rounded-xl border border-civic-border p-6 sm:p-8 mb-8 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
             <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-[#E8F0E8] text-[#173F35] border border-[#E3E7E1]">
+              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-civic-sage text-civic-forest border border-civic-border">
                 {scheme.category}
               </span>
-              <span className="text-xs font-mono font-medium px-2 py-0.5 rounded-md bg-[#F7F5EF] text-[#69756D] border border-[#E3E7E1]">
+              <span className="text-xs font-mono font-medium px-2 py-0.5 rounded-md bg-civic-ivory text-civic-muted border border-civic-border">
                 {scheme.code}
               </span>
             </div>
 
-            <div className="flex items-center gap-1.5 text-xs font-medium text-[#173F35]">
-              <Landmark className="w-3.5 h-3.5 text-[#2F6B52]" />
+            <div className="flex items-center gap-1.5 text-xs font-medium text-civic-forest">
+              <Landmark className="w-3.5 h-3.5 text-civic-green" />
               <span>
                 {scheme.level === 'CENTRAL'
                   ? isHi
-                    ? 'केंद्रीय सरकार'
+                    ? 'à¤•à¥‡à¤‚à¤¦à¥à¤°à¥€à¤¯ à¤¸à¤°à¤•à¤¾à¤°'
                     : 'Central Government'
                   : scheme.state}
               </span>
             </div>
           </div>
 
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#202923] leading-tight mb-2 tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-civic-text leading-tight mb-2 tracking-tight">
             {primaryTitle}
           </h1>
-          <p className="text-xs sm:text-sm text-[#69756D] mb-4 font-normal">{secondaryTitle}</p>
+          <p className="text-xs sm:text-sm text-civic-muted mb-4 font-normal">{secondaryTitle}</p>
 
-          <p className="text-sm text-[#202923]/90 leading-relaxed mb-6 font-normal">{summary}</p>
+          <p className="text-sm text-civic-text/90 leading-relaxed mb-6 font-normal">{summary}</p>
 
           {/* Action and Source Links */}
-          <div className="flex flex-wrap items-center gap-3 pt-5 border-t border-[#E3E7E1]">
+          <div className="flex flex-wrap items-center gap-3 pt-5 border-t border-civic-border">
             {scheme.applicationUrl && (
               <a
                 href={scheme.applicationUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-2 rounded-lg bg-[#173F35] hover:bg-[#2F6B52] text-[#FFFFFF] font-semibold text-xs transition flex items-center gap-1.5 shadow-xs"
+                className="px-4 py-2 rounded-lg bg-civic-forest hover:bg-civic-green text-white font-semibold text-xs transition flex items-center gap-1.5 shadow-xs"
               >
-                <span>{isHi ? 'आधिकारिक आवेदन पोर्टल' : 'Official Application Portal'}</span>
+                <span>{isHi ? 'à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤†à¤µà¥‡à¤¦à¤¨ à¤ªà¥‹à¤°à¥à¤Ÿà¤²' : 'Official Application Portal'}</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}
@@ -211,16 +211,16 @@ export default function SchemeDetailPage() {
               href={scheme.sourceUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2 rounded-lg border border-[#E3E7E1] bg-[#FFFFFF] hover:bg-[#F7F5EF] text-[#202923] font-semibold text-xs transition flex items-center gap-1.5"
+              className="px-4 py-2 rounded-lg border border-civic-border bg-white hover:bg-civic-ivory text-civic-text font-semibold text-xs transition flex items-center gap-1.5"
             >
-              <span>{isHi ? 'मंत्रालय दिशानिर्देश' : 'Ministry Guidelines'}</span>
-              <ExternalLink className="w-3.5 h-3.5 text-[#69756D]" />
+              <span>{isHi ? 'à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯ à¤¦à¤¿à¤¶à¤¾à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶' : 'Ministry Guidelines'}</span>
+              <ExternalLink className="w-3.5 h-3.5 text-civic-muted" />
             </a>
 
-            <div className="ml-auto text-xs text-[#69756D] flex items-center gap-1.5">
+            <div className="ml-auto text-xs text-civic-muted flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5" />
               <span>
-                {isHi ? 'सत्यापन तिथि:' : 'Verified on:'}{' '}
+                {isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¨ à¤¤à¤¿à¤¥à¤¿:' : 'Verified on:'}{' '}
                 {new Date(scheme.verifiedAt).toLocaleDateString()}
               </span>
             </div>
@@ -232,32 +232,32 @@ export default function SchemeDetailPage() {
           {/* Main Content (7 Cols) */}
           <div className="lg:col-span-7 space-y-6">
             {/* Key Benefits Card */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 sm:p-6 shadow-xs">
-              <h2 className="text-base font-bold text-[#202923] mb-3 flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#2F6B52]" />
-                <span>{isHi ? 'योजना के प्रमुख लाभ एवं सहायता' : 'Key Scheme Benefits & Assistance'}</span>
+            <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
+              <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-civic-green" />
+                <span>{isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥‡ à¤ªà¥à¤°à¤®à¥à¤– à¤²à¤¾à¤­ à¤à¤µà¤‚ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾' : 'Key Scheme Benefits & Assistance'}</span>
               </h2>
-              <div className="bg-[#F7F5EF] border border-[#E3E7E1] rounded-lg p-4 text-xs sm:text-sm text-[#202923] leading-relaxed font-medium">
+              <div className="bg-civic-ivory border border-civic-border rounded-lg p-4 text-xs sm:text-sm text-civic-text leading-relaxed font-medium">
                 {benefits}
               </div>
             </div>
 
             {/* In-Depth Details */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 sm:p-6 shadow-xs">
-              <h2 className="text-base font-bold text-[#202923] mb-3 flex items-center gap-2">
-                <FileText className="w-4 h-4 text-[#2F6B52]" />
-                <span>{isHi ? 'विस्तृत विवरण एवं उद्देश्य' : 'Detailed Overview & Objectives'}</span>
+            <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
+              <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
+                <FileText className="w-4 h-4 text-civic-green" />
+                <span>{isHi ? 'à¤µà¤¿à¤¸à¥à¤¤à¥ƒà¤¤ à¤µà¤¿à¤µà¤°à¤£ à¤à¤µà¤‚ à¤‰à¤¦à¥à¤¦à¥‡à¤¶à¥à¤¯' : 'Detailed Overview & Objectives'}</span>
               </h2>
-              <p className="text-xs sm:text-sm text-[#202923]/90 leading-relaxed whitespace-pre-line font-normal">
+              <p className="text-xs sm:text-sm text-civic-text/90 leading-relaxed whitespace-pre-line font-normal">
                 {details}
               </p>
             </div>
 
             {/* Mandatory Criteria List */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 sm:p-6 shadow-xs">
-              <h2 className="text-base font-bold text-[#202923] mb-3 flex items-center gap-2">
-                <Scale className="w-4 h-4 text-[#2F6B52]" />
-                <span>{isHi ? 'अनिवार्य पात्रता शर्तें (नियम इंजन)' : 'Mandatory Eligibility Criteria'}</span>
+            <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
+              <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
+                <Scale className="w-4 h-4 text-civic-green" />
+                <span>{isHi ? 'à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¶à¤°à¥à¤¤à¥‡à¤‚ (à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨)' : 'Mandatory Eligibility Criteria'}</span>
               </h2>
 
               {scheme.criteria && scheme.criteria.length > 0 ? (
@@ -265,48 +265,48 @@ export default function SchemeDetailPage() {
                   {scheme.criteria.map((c, i) => (
                     <div
                       key={i}
-                      className="flex items-start justify-between gap-3 p-3 rounded-lg border border-[#E3E7E1] bg-[#F7F5EF]/40 text-xs"
+                      className="flex items-start justify-between gap-3 p-3 rounded-lg border border-civic-border bg-civic-ivory/40 text-xs"
                     >
                       <div>
-                        <span className="font-bold text-[#202923] block mb-0.5">
+                        <span className="font-bold text-civic-text block mb-0.5">
                           {isHi ? c.labelHi : c.labelEn}
                         </span>
-                        <span className="text-[11px] text-[#69756D] font-mono">
+                        <span className="text-[11px] text-civic-muted font-mono">
                           {c.field} {c.operator} {JSON.stringify(c.value)}
                         </span>
                       </div>
-                      <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E8F0E8] text-[#173F35] border border-[#E3E7E1] shrink-0">
-                        {isHi ? 'अनिवार्य' : 'Mandatory'}
+                      <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-civic-sage text-civic-forest border border-civic-border shrink-0">
+                        {isHi ? 'à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯' : 'Mandatory'}
                       </span>
                     </div>
                   ))}
                 </div>
               ) : (
-                <p className="text-xs text-[#69756D] italic">
-                  {isHi ? 'सार्वभौमिक पात्रता लागू है।' : 'Universal public eligibility applies.'}
+                <p className="text-xs text-civic-muted italic">
+                  {isHi ? 'à¤¸à¤¾à¤°à¥à¤µà¤­à¥Œà¤®à¤¿à¤• à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤²à¤¾à¤—à¥‚ à¤¹à¥ˆà¥¤' : 'Universal public eligibility applies.'}
                 </p>
               )}
             </div>
 
             {/* Official Sources Citation */}
             {scheme.sources && scheme.sources.length > 0 && (
-              <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 sm:p-6 shadow-xs">
-                <h2 className="text-base font-bold text-[#202923] mb-3 flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-[#2F6B52]" />
-                  <span>{isHi ? 'प्रमाणित सरकारी स्रोत' : 'Official Data Sources'}</span>
+              <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
+                <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-civic-green" />
+                  <span>{isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¸à¥à¤°à¥‹à¤¤' : 'Official Data Sources'}</span>
                 </h2>
                 <div className="space-y-2">
                   {scheme.sources.map((src, i) => (
                     <div
                       key={i}
-                      className="flex items-center justify-between text-xs p-2.5 rounded-lg border border-[#E3E7E1] bg-[#F7F5EF]/30"
+                      className="flex items-center justify-between text-xs p-2.5 rounded-lg border border-civic-border bg-civic-ivory/30"
                     >
-                      <span className="font-medium text-[#202923]">{src.title}</span>
+                      <span className="font-medium text-civic-text">{src.title}</span>
                       <a
                         href={src.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#173F35] hover:underline flex items-center gap-1 font-semibold"
+                        className="text-civic-forest hover:underline flex items-center gap-1 font-semibold"
                       >
                         <span>{src.sourceType}</span>
                         <ExternalLink className="w-3 h-3" />
@@ -320,93 +320,93 @@ export default function SchemeDetailPage() {
 
           {/* Quick Eligibility Evaluator Sidebar (5 Cols) */}
           <div className="lg:col-span-5">
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-5 sm:p-6 shadow-xs sticky top-24">
+            <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs sticky top-24">
               <div className="flex items-center gap-2 mb-1">
-                <Sparkles className="w-4 h-4 text-[#D99A42]" />
-                <h3 className="text-base font-bold text-[#202923]">
-                  {isHi ? 'त्वरित पात्रता जांच' : 'Check Your Eligibility'}
+                <Sparkles className="w-4 h-4 text-civic-saffron" />
+                <h3 className="text-base font-bold text-civic-text">
+                  {isHi ? 'à¤¤à¥à¤µà¤°à¤¿à¤¤ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤š' : 'Check Your Eligibility'}
                 </h3>
               </div>
-              <p className="text-xs text-[#69756D] mb-4 leading-relaxed font-normal">
+              <p className="text-xs text-civic-muted mb-4 leading-relaxed font-normal">
                 {isHi
-                  ? 'अपना विवरण दर्ज करें और नियम इंजन से तुरंत अपनी पात्रता जांचें।'
+                  ? 'à¤…à¤ªà¤¨à¤¾ à¤µà¤¿à¤µà¤°à¤£ à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨ à¤¸à¥‡ à¤¤à¥à¤°à¤‚à¤¤ à¤…à¤ªà¤¨à¥€ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤šà¥‡à¤‚à¥¤'
                   : 'Enter your basic details to test deterministic rule compliance instantly.'}
               </p>
 
               <form onSubmit={handleQuickCheck} className="space-y-3">
                 <div>
-                  <label className="block text-xs font-semibold text-[#202923] mb-1">
-                    {isHi ? 'आपकी आयु (Age in Years)' : 'Age (Years)'}
+                  <label className="block text-xs font-semibold text-civic-text mb-1">
+                    {isHi ? 'à¤†à¤ªà¤•à¥€ à¤†à¤¯à¥ (Age in Years)' : 'Age (Years)'}
                   </label>
                   <input
                     type="number"
                     value={userAge}
                     onChange={(e) => setUserAge(e.target.value)}
                     placeholder="e.g. 25"
-                    className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF]"
+                    className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#202923] mb-1">
-                    {isHi ? 'लिंग (Gender)' : 'Gender'}
+                  <label className="block text-xs font-semibold text-civic-text mb-1">
+                    {isHi ? 'à¤²à¤¿à¤‚à¤— (Gender)' : 'Gender'}
                   </label>
                   <select
                     value={userGender}
                     onChange={(e) => setUserGender(e.target.value)}
-                    className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] text-[#202923]"
+                    className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text"
                   >
-                    <option value="">{isHi ? 'चयन करें' : 'Select'}</option>
-                    <option value="MALE">{isHi ? 'पुरुष (Male)' : 'Male'}</option>
-                    <option value="FEMALE">{isHi ? 'महिला (Female)' : 'Female'}</option>
-                    <option value="OTHER">{isHi ? 'अन्य (Other)' : 'Other'}</option>
+                    <option value="">{isHi ? 'à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚' : 'Select'}</option>
+                    <option value="MALE">{isHi ? 'à¤ªà¥à¤°à¥à¤· (Male)' : 'Male'}</option>
+                    <option value="FEMALE">{isHi ? 'à¤®à¤¹à¤¿à¤²à¤¾ (Female)' : 'Female'}</option>
+                    <option value="OTHER">{isHi ? 'à¤…à¤¨à¥à¤¯ (Other)' : 'Other'}</option>
                   </select>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#202923] mb-1">
-                    {isHi ? 'व्यवसाय (Occupation)' : 'Occupation'}
+                  <label className="block text-xs font-semibold text-civic-text mb-1">
+                    {isHi ? 'à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ (Occupation)' : 'Occupation'}
                   </label>
                   <select
                     value={userOccupation}
                     onChange={(e) => setUserOccupation(e.target.value)}
-                    className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] text-[#202923]"
+                    className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text"
                   >
-                    <option value="">{isHi ? 'चयन करें' : 'Select'}</option>
-                    <option value="FARMER">{isHi ? 'किसान (Farmer)' : 'Farmer'}</option>
-                    <option value="STUDENT">{isHi ? 'छात्र (Student)' : 'Student'}</option>
-                    <option value="VENDOR">{isHi ? 'रेहड़ी-पटरी वेंडर (Street Vendor)' : 'Street Vendor'}</option>
-                    <option value="DAILY_WAGE_WORKER">{isHi ? 'दैनिक मजदूर (Daily Wage Worker)' : 'Daily Wage Worker'}</option>
-                    <option value="OTHER">{isHi ? 'अन्य (Other)' : 'Other'}</option>
+                    <option value="">{isHi ? 'à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚' : 'Select'}</option>
+                    <option value="FARMER">{isHi ? 'à¤•à¤¿à¤¸à¤¾à¤¨ (Farmer)' : 'Farmer'}</option>
+                    <option value="STUDENT">{isHi ? 'à¤›à¤¾à¤¤à¥à¤° (Student)' : 'Student'}</option>
+                    <option value="VENDOR">{isHi ? 'à¤°à¥‡à¤¹à¤¡à¤¼à¥€-à¤ªà¤Ÿà¤°à¥€ à¤µà¥‡à¤‚à¤¡à¤° (Street Vendor)' : 'Street Vendor'}</option>
+                    <option value="DAILY_WAGE_WORKER">{isHi ? 'à¤¦à¥ˆà¤¨à¤¿à¤• à¤®à¤œà¤¦à¥‚à¤° (Daily Wage Worker)' : 'Daily Wage Worker'}</option>
+                    <option value="OTHER">{isHi ? 'à¤…à¤¨à¥à¤¯ (Other)' : 'Other'}</option>
                   </select>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#202923] mb-1">
-                    {isHi ? 'वार्षिक पारिवारिक आय (₹)' : 'Annual Household Income (₹)'}
+                  <label className="block text-xs font-semibold text-civic-text mb-1">
+                    {isHi ? 'à¤µà¤¾à¤°à¥à¤·à¤¿à¤• à¤ªà¤¾à¤°à¤¿à¤µà¤¾à¤°à¤¿à¤• à¤†à¤¯ (â‚¹)' : 'Annual Household Income (â‚¹)'}
                   </label>
                   <input
                     type="number"
                     value={userIncome}
                     onChange={(e) => setUserIncome(e.target.value)}
                     placeholder="e.g. 150000"
-                    className="w-full px-3 py-2 rounded-lg border border-[#E3E7E1] text-xs focus:outline-none focus:border-[#173F35] bg-[#F7F5EF]/30 focus:bg-[#FFFFFF]"
+                    className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isEvaluating}
-                  className="w-full py-2.5 bg-[#173F35] hover:bg-[#2F6B52] text-[#FFFFFF] font-semibold rounded-lg text-xs transition flex items-center justify-center gap-1.5 cursor-pointer shadow-xs disabled:opacity-60"
+                  className="w-full py-2.5 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition flex items-center justify-center gap-1.5 cursor-pointer shadow-xs disabled:opacity-60"
                 >
                   <ShieldCheck className="w-3.5 h-3.5" />
                   <span>
                     {isEvaluating
                       ? isHi
-                        ? 'जांच हो रही है...'
+                        ? 'à¤œà¤¾à¤‚à¤š à¤¹à¥‹ à¤°à¤¹à¥€ à¤¹à¥ˆ...'
                         : 'Evaluating...'
                       : isHi
-                      ? 'मेरी पात्रता जांचें'
+                      ? 'à¤®à¥‡à¤°à¥€ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤šà¥‡à¤‚'
                       : 'Evaluate Eligibility'}
                   </span>
                 </button>
@@ -422,32 +422,32 @@ export default function SchemeDetailPage() {
 
               {/* Evaluation Result Feedback */}
               {evaluationResult && (
-                <div className="mt-4 pt-4 border-t border-[#E3E7E1]">
+                <div className="mt-4 pt-4 border-t border-civic-border">
                   <div className="mb-3">
                     {evaluationResult.status === 'POTENTIALLY_ELIGIBLE' && (
                       <div className="bg-[#EAF4EE] text-[#1B6A47] p-3 rounded-lg border border-[#C8E6D3] text-xs font-bold flex items-center gap-2">
                         <CheckCircle2 className="w-4 h-4 shrink-0 text-[#1B6A47]" />
-                        <span>{isHi ? 'बधाई! आप इस योजना के लिए संभावित पात्र हैं।' : 'You appear POTENTIALLY ELIGIBLE!'}</span>
+                        <span>{isHi ? 'à¤¬à¤§à¤¾à¤ˆ! à¤†à¤ª à¤‡à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤‚à¤­à¤¾à¤µà¤¿à¤¤ à¤ªà¤¾à¤¤à¥à¤° à¤¹à¥ˆà¤‚à¥¤' : 'You appear POTENTIALLY ELIGIBLE!'}</span>
                       </div>
                     )}
                     {evaluationResult.status === 'NOT_ELIGIBLE' && (
                       <div className="bg-[#FCEEEE] text-[#8E3030] p-3 rounded-lg border border-[#F4C7C7] text-xs font-bold flex items-center gap-2">
                         <XCircle className="w-4 h-4 shrink-0 text-[#8E3030]" />
-                        <span>{isHi ? 'आप वर्तमान में इस योजना की शर्तों को पूरा नहीं करते।' : 'You are currently NOT ELIGIBLE.'}</span>
+                        <span>{isHi ? 'à¤†à¤ª à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨ à¤®à¥‡à¤‚ à¤‡à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥€ à¤¶à¤°à¥à¤¤à¥‹à¤‚ à¤•à¥‹ à¤ªà¥‚à¤°à¤¾ à¤¨à¤¹à¥€à¤‚ à¤•à¤°à¤¤à¥‡à¥¤' : 'You are currently NOT ELIGIBLE.'}</span>
                       </div>
                     )}
                     {evaluationResult.status === 'NEEDS_INFORMATION' && (
                       <div className="bg-[#FCF5E8] text-[#9E6714] p-3 rounded-lg border border-[#F5DFB5] text-xs font-bold flex items-center gap-2">
                         <HelpCircle className="w-4 h-4 shrink-0 text-[#9E6714]" />
-                        <span>{isHi ? 'पात्रता निर्धारण के लिए अतिरिक्त जानकारी चाहिए।' : 'NEEDS ADDITIONAL INFORMATION.'}</span>
+                        <span>{isHi ? 'à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤°à¥à¤§à¤¾à¤°à¤£ à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤šà¤¾à¤¹à¤¿à¤à¥¤' : 'NEEDS ADDITIONAL INFORMATION.'}</span>
                       </div>
                     )}
                   </div>
 
                   {explanationText && (
-                    <div className="text-xs text-[#202923] bg-[#F7F5EF] border border-[#E3E7E1] rounded-lg p-3 leading-relaxed whitespace-pre-line font-normal">
-                      <span className="font-bold text-[#173F35] block mb-1">
-                        {isHi ? 'नियम-आधारित स्पष्टीकरण:' : 'Grounded Explanation:'}
+                    <div className="text-xs text-civic-text bg-civic-ivory border border-civic-border rounded-lg p-3 leading-relaxed whitespace-pre-line font-normal">
+                      <span className="font-bold text-civic-forest block mb-1">
+                        {isHi ? 'à¤¨à¤¿à¤¯à¤®-à¤†à¤§à¤¾à¤°à¤¿à¤¤ à¤¸à¥à¤ªà¤·à¥à¤Ÿà¥€à¤•à¤°à¤£:' : 'Grounded Explanation:'}
                       </span>
                       {explanationText}
                     </div>
@@ -456,9 +456,9 @@ export default function SchemeDetailPage() {
               )}
 
               {/* Authority Disclaimer Note */}
-              <div className="mt-4 pt-3 border-t border-[#E3E7E1] text-[11px] text-[#69756D] leading-tight">
+              <div className="mt-4 pt-3 border-t border-civic-border text-[11px] text-civic-muted leading-tight">
                 {isHi
-                  ? 'अंतिम पात्रता निर्णय संबंधित अधिकृत मंत्रालय या नोडल एजेंसी द्वारा निर्धारित किया जाता है।'
+                  ? 'à¤…à¤‚à¤¤à¤¿à¤® à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤°à¥à¤£à¤¯ à¤¸à¤‚à¤¬à¤‚à¤§à¤¿à¤¤ à¤…à¤§à¤¿à¤•à¥ƒà¤¤ à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯ à¤¯à¤¾ à¤¨à¥‹à¤¡à¤² à¤à¤œà¥‡à¤‚à¤¸à¥€ à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤¨à¤¿à¤°à¥à¤§à¤¾à¤°à¤¿à¤¤ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤'
                   : 'Final eligibility determination is subject to document verification by the administering ministry/authority.'}
               </div>
             </div>

@@ -43,7 +43,7 @@ export default function AssistantPage() {
       id: 'welcome-1',
       sender: 'assistant',
       text: isHi
-        ? 'नमस्ते! मैं योजनामित्र का आधिकारिक एआई एवं वॉइस सहायक हूँ।\n\nआप अपनी आयु, राज्य, व्यवसाय (जैसे किसान, छात्र, व्यवसायी), या पारिवारिक आय बोलकर या लिखकर साझा करें। मैं बिना किसी भ्रामक अनुमान के केवल आधिकारिक सरकारी नियमों के आधार पर आपके लिए उपयुक्त योजनाएं खोजूँगा।'
+        ? 'à¤¨à¤®à¤¸à¥à¤¤à¥‡! à¤®à¥ˆà¤‚ à¤¯à¥‹à¤œà¤¨à¤¾à¤®à¤¿à¤¤à¥à¤° à¤•à¤¾ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤à¤†à¤ˆ à¤à¤µà¤‚ à¤µà¥‰à¤‡à¤¸ à¤¸à¤¹à¤¾à¤¯à¤• à¤¹à¥‚à¤à¥¤\n\nà¤†à¤ª à¤…à¤ªà¤¨à¥€ à¤†à¤¯à¥, à¤°à¤¾à¤œà¥à¤¯, à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ (à¤œà¥ˆà¤¸à¥‡ à¤•à¤¿à¤¸à¤¾à¤¨, à¤›à¤¾à¤¤à¥à¤°, à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯à¥€), à¤¯à¤¾ à¤ªà¤¾à¤°à¤¿à¤µà¤¾à¤°à¤¿à¤• à¤†à¤¯ à¤¬à¥‹à¤²à¤•à¤° à¤¯à¤¾ à¤²à¤¿à¤–à¤•à¤° à¤¸à¤¾à¤à¤¾ à¤•à¤°à¥‡à¤‚à¥¤ à¤®à¥ˆà¤‚ à¤¬à¤¿à¤¨à¤¾ à¤•à¤¿à¤¸à¥€ à¤­à¥à¤°à¤¾à¤®à¤• à¤…à¤¨à¥à¤®à¤¾à¤¨ à¤•à¥‡ à¤•à¥‡à¤µà¤² à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¨à¤¿à¤¯à¤®à¥‹à¤‚ à¤•à¥‡ à¤†à¤§à¤¾à¤° à¤ªà¤° à¤†à¤ªà¤•à¥‡ à¤²à¤¿à¤ à¤‰à¤ªà¤¯à¥à¤•à¥à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ à¤–à¥‹à¤œà¥‚à¤à¤—à¤¾à¥¤'
         : 'Hello! I am the YojanaMitra Official AI & Voice Assistant.\n\nPlease share your age, state, occupation (e.g. farmer, student, vendor), or annual household income in Hindi or English. I will deterministically evaluate your profile against verified welfare rules with zero hallucination.',
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
       isAiGenerated: true,
@@ -90,7 +90,7 @@ export default function AssistantPage() {
       return;
     }
 
-    const cleanText = text.replace(/[*#_•]/g, '');
+    const cleanText = text.replace(/[*#_â€¢]/g, '');
     const utterance = new SpeechSynthesisUtterance(cleanText);
     utterance.lang = isHi ? 'hi-IN' : 'en-IN';
     utterance.rate = 0.95;
@@ -149,7 +149,7 @@ export default function AssistantPage() {
         id: `err-${Date.now()}`,
         sender: 'assistant',
         text: isHi
-          ? `सर्वर से संपर्क करने में समस्या आई (${err.message || 'नेटवर्क त्रुटि'})। कृपया सुनिश्चित करें कि बैकएंड सेवा चालू है।`
+          ? `à¤¸à¤°à¥à¤µà¤° à¤¸à¥‡ à¤¸à¤‚à¤ªà¤°à¥à¤• à¤•à¤°à¤¨à¥‡ à¤®à¥‡à¤‚ à¤¸à¤®à¤¸à¥à¤¯à¤¾ à¤†à¤ˆ (${err.message || 'à¤¨à¥‡à¤Ÿà¤µà¤°à¥à¤• à¤¤à¥à¤°à¥à¤Ÿà¤¿'})à¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤¸à¥à¤¨à¤¿à¤¶à¥à¤šà¤¿à¤¤ à¤•à¤°à¥‡à¤‚ à¤•à¤¿ à¤¬à¥ˆà¤•à¤à¤‚à¤¡ à¤¸à¥‡à¤µà¤¾ à¤šà¤¾à¤²à¥‚ à¤¹à¥ˆà¥¤`
           : `Failed to reach YojanaMitra API server (${err.message || 'Network error'}). Please verify Express backend is running.`,
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
       };
@@ -176,7 +176,7 @@ export default function AssistantPage() {
         id: `welcome-${Date.now()}`,
         sender: 'assistant',
         text: isHi
-          ? 'सत्र रीसेट कर दिया गया है। कृपया अपने बारे में बताएं।'
+          ? 'à¤¸à¤¤à¥à¤° à¤°à¥€à¤¸à¥‡à¤Ÿ à¤•à¤° à¤¦à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤•à¥ƒà¤ªà¤¯à¤¾ à¤…à¤ªà¤¨à¥‡ à¤¬à¤¾à¤°à¥‡ à¤®à¥‡à¤‚ à¤¬à¤¤à¤¾à¤à¤‚à¥¤'
           : 'Conversation reset. Please share your details to explore schemes.',
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
       },
@@ -186,27 +186,27 @@ export default function AssistantPage() {
   const profileCount = Object.keys(profile).length;
 
   return (
-    <div className="bg-[#F7F5EF] min-h-[calc(100vh-4.5rem)] py-6 sm:py-8 text-[#202923]">
+    <div className="bg-civic-ivory min-h-[calc(100vh-4.5rem)] py-6 sm:py-8 text-civic-text">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Toolbar */}
-        <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-4 mb-6 shadow-xs flex flex-wrap items-center justify-between gap-4">
+        <div className="bg-white rounded-xl border border-civic-border p-4 mb-6 shadow-xs flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg bg-[#173F35] text-white flex items-center justify-center shadow-xs">
-              <Bot className="w-5 h-5 text-[#D99A42]" />
+            <div className="w-10 h-10 rounded-lg bg-civic-forest text-white flex items-center justify-center shadow-xs">
+              <Bot className="w-5 h-5 text-civic-saffron" />
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-base sm:text-lg font-bold text-[#202923] tracking-tight">
-                  {isHi ? 'योजनामित्र एआई एवं वॉइस सहायक' : 'YojanaMitra AI & Voice Assistant'}
+                <h1 className="text-base sm:text-lg font-bold text-civic-text tracking-tight">
+                  {isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾à¤®à¤¿à¤¤à¥à¤° à¤à¤†à¤ˆ à¤à¤µà¤‚ à¤µà¥‰à¤‡à¤¸ à¤¸à¤¹à¤¾à¤¯à¤•' : 'YojanaMitra AI & Voice Assistant'}
                 </h1>
-                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-[#E8F0E8] text-[#173F35] border border-[#E3E7E1]">
-                  {isHi ? 'सत्यापित नियम इंजन' : 'Deterministic Rule Engine'}
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-civic-sage text-civic-forest border border-civic-border">
+                  {isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨' : 'Deterministic Rule Engine'}
                 </span>
               </div>
-              <p className="text-xs text-[#69756D]">
+              <p className="text-xs text-civic-muted">
                 {isHi
-                  ? 'बोलकर या लिखकर संवाद करें • आधिकारिक भारत सरकार नियमों से पुष्ट'
-                  : 'Bilingual Hindi/English • Grounded in official myScheme & ministerial criteria'}
+                  ? 'à¤¬à¥‹à¤²à¤•à¤° à¤¯à¤¾ à¤²à¤¿à¤–à¤•à¤° à¤¸à¤‚à¤µà¤¾à¤¦ à¤•à¤°à¥‡à¤‚ â€¢ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤­à¤¾à¤°à¤¤ à¤¸à¤°à¤•à¤¾à¤° à¤¨à¤¿à¤¯à¤®à¥‹à¤‚ à¤¸à¥‡ à¤ªà¥à¤·à¥à¤Ÿ'
+                  : 'Bilingual Hindi/English â€¢ Grounded in official myScheme & ministerial criteria'}
               </p>
             </div>
           </div>
@@ -214,17 +214,17 @@ export default function AssistantPage() {
           <div className="flex items-center gap-2">
             <button
               onClick={() => setLanguage(isHi ? 'en' : 'hi')}
-              className="px-2.5 py-1.5 text-xs font-semibold rounded-lg border border-[#E3E7E1] bg-[#FFFFFF] hover:bg-[#F7F5EF] text-[#202923] transition cursor-pointer"
+              className="px-2.5 py-1.5 text-xs font-semibold rounded-lg border border-civic-border bg-white hover:bg-civic-ivory text-civic-text transition cursor-pointer"
             >
-              {isHi ? 'Switch to English' : 'हिंदी में बदलें'}
+              {isHi ? 'Switch to English' : 'à¤¹à¤¿à¤‚à¤¦à¥€ à¤®à¥‡à¤‚ à¤¬à¤¦à¤²à¥‡à¤‚'}
             </button>
             <button
               onClick={resetConversation}
-              className="px-2.5 py-1.5 text-xs font-semibold rounded-lg border border-[#E3E7E1] bg-[#FFFFFF] text-[#202923] hover:bg-[#FCEEEE] hover:text-[#8E3030] hover:border-[#F4C7C7] transition flex items-center gap-1 cursor-pointer"
+              className="px-2.5 py-1.5 text-xs font-semibold rounded-lg border border-civic-border bg-white text-civic-text hover:bg-[#FCEEEE] hover:text-[#8E3030] hover:border-[#F4C7C7] transition flex items-center gap-1 cursor-pointer"
               title="Reset profile and chat"
             >
               <RotateCcw className="w-3.5 h-3.5" />
-              <span>{isHi ? 'रीसेट' : 'Reset'}</span>
+              <span>{isHi ? 'à¤°à¥€à¤¸à¥‡à¤Ÿ' : 'Reset'}</span>
             </button>
           </div>
         </div>
@@ -232,15 +232,15 @@ export default function AssistantPage() {
         {/* Main Grid: Left Chat Panel, Right Live Citizen Profile & Matched Schemes */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           {/* Chat Window (7 Cols) */}
-          <div className="lg:col-span-7 flex flex-col bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] shadow-xs h-[650px] overflow-hidden">
+          <div className="lg:col-span-7 flex flex-col bg-white rounded-xl border border-civic-border shadow-xs h-[650px] overflow-hidden">
             {/* Live Assistant Status Header */}
-            <div className="px-4 py-2.5 border-b border-[#E3E7E1] bg-[#F7F5EF]/60 flex items-center justify-between text-xs text-[#69756D]">
+            <div className="px-4 py-2.5 border-b border-civic-border bg-civic-ivory/60 flex items-center justify-between text-xs text-civic-muted">
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#2F6B52]" />
-                <span className="font-semibold text-[#202923]">
-                  {isHi ? 'एआई सहायक सक्रिय' : 'Assistant Online'}
+                <span className="w-2 h-2 rounded-full bg-civic-green" />
+                <span className="font-semibold text-civic-text">
+                  {isHi ? 'à¤à¤†à¤ˆ à¤¸à¤¹à¤¾à¤¯à¤• à¤¸à¤•à¥à¤°à¤¿à¤¯' : 'Assistant Online'}
                 </span>
-                <span>•</span>
+                <span>â€¢</span>
                 <span className="text-[11px]">Google Gemini 2.5 Flash SDK</span>
               </div>
               <div className="text-[11px] font-mono">
@@ -256,7 +256,7 @@ export default function AssistantPage() {
             </div>
 
             {/* Messages Scroll Area */}
-            <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-4 bg-[#F7F5EF]/30">
+            <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-4 bg-civic-ivory/30">
               {messages.map((msg) => {
                 const isBot = msg.sender === 'assistant';
                 return (
@@ -267,25 +267,25 @@ export default function AssistantPage() {
                     <div
                       className={`w-7 h-7 rounded-lg shrink-0 flex items-center justify-center text-xs font-bold shadow-2xs ${
                         isBot
-                          ? 'bg-[#173F35] text-white'
-                          : 'bg-[#202923] text-white'
+                          ? 'bg-civic-forest text-white'
+                          : 'bg-civic-text text-white'
                       }`}
                     >
-                      {isBot ? <Bot className="w-4 h-4 text-[#D99A42]" /> : <User className="w-4 h-4" />}
+                      {isBot ? <Bot className="w-4 h-4 text-civic-saffron" /> : <User className="w-4 h-4" />}
                     </div>
 
                     <div
                       className={`max-w-[85%] rounded-xl p-3.5 text-xs sm:text-sm leading-relaxed ${
                         isBot
-                          ? 'bg-[#FFFFFF] text-[#202923] border border-[#E3E7E1] rounded-tl-xs shadow-xs'
-                          : 'bg-[#173F35] text-[#FFFFFF] rounded-tr-xs shadow-xs'
+                          ? 'bg-white text-civic-text border border-civic-border rounded-tl-xs shadow-xs'
+                          : 'bg-civic-forest text-white rounded-tr-xs shadow-xs'
                       }`}
                     >
                       <div className="whitespace-pre-line font-normal">{msg.text}</div>
 
                       <div
                         className={`text-[10px] mt-2 flex items-center justify-between gap-3 ${
-                          isBot ? 'text-[#69756D]' : 'text-[#E8F0E8]/70'
+                          isBot ? 'text-civic-muted' : 'text-civic-sage/70'
                         }`}
                       >
                         <span className="font-mono">{msg.timestamp}</span>
@@ -293,11 +293,11 @@ export default function AssistantPage() {
                         {isBot && (
                           <button
                             onClick={() => speakText(msg.text)}
-                            className="hover:text-[#173F35] text-[#69756D] transition flex items-center gap-1 cursor-pointer font-medium"
+                            className="hover:text-civic-forest text-civic-muted transition flex items-center gap-1 cursor-pointer font-medium"
                             title="Listen to response"
                           >
-                            <Volume2 className="w-3.5 h-3.5 text-[#2F6B52]" />
-                            <span>{isSpeaking ? (isHi ? 'रोकें' : 'Stop') : (isHi ? 'सुनें' : 'Listen')}</span>
+                            <Volume2 className="w-3.5 h-3.5 text-civic-green" />
+                            <span>{isSpeaking ? (isHi ? 'à¤°à¥‹à¤•à¥‡à¤‚' : 'Stop') : (isHi ? 'à¤¸à¥à¤¨à¥‡à¤‚' : 'Listen')}</span>
                           </button>
                         )}
                       </div>
@@ -308,13 +308,13 @@ export default function AssistantPage() {
 
               {isSending && (
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-lg bg-[#173F35] text-white flex items-center justify-center text-xs">
-                    <Bot className="w-4 h-4 animate-spin text-[#D99A42]" />
+                  <div className="w-7 h-7 rounded-lg bg-civic-forest text-white flex items-center justify-center text-xs">
+                    <Bot className="w-4 h-4 animate-spin text-civic-saffron" />
                   </div>
-                  <div className="bg-[#FFFFFF] border border-[#E3E7E1] rounded-xl p-3 text-xs text-[#202923] font-medium flex items-center gap-2 shadow-xs">
+                  <div className="bg-white border border-civic-border rounded-xl p-3 text-xs text-civic-text font-medium flex items-center gap-2 shadow-xs">
                     <span>
                       {isHi
-                        ? 'योजनामित्र नियमों और विवरण का मिलान कर रहा है...'
+                        ? 'à¤¯à¥‹à¤œà¤¨à¤¾à¤®à¤¿à¤¤à¥à¤° à¤¨à¤¿à¤¯à¤®à¥‹à¤‚ à¤”à¤° à¤µà¤¿à¤µà¤°à¤£ à¤•à¤¾ à¤®à¤¿à¤²à¤¾à¤¨ à¤•à¤° à¤°à¤¹à¤¾ à¤¹à¥ˆ...'
                         : 'Matching extracted citizen profile against verified criteria...'}
                     </span>
                   </div>
@@ -333,7 +333,7 @@ export default function AssistantPage() {
             )}
 
             {/* Input Form Area */}
-            <div className="p-3 sm:p-3.5 bg-[#FFFFFF] border-t border-[#E3E7E1]">
+            <div className="p-3 sm:p-3.5 bg-white border-t border-civic-border">
               <form
                 onSubmit={(e) => {
                   e.preventDefault();
@@ -349,16 +349,16 @@ export default function AssistantPage() {
                     placeholder={
                       isListening
                         ? isHi
-                          ? 'सुन रहा हूँ... बोलिए...'
+                          ? 'à¤¸à¥à¤¨ à¤°à¤¹à¤¾ à¤¹à¥‚à¤... à¤¬à¥‹à¤²à¤¿à¤...'
                           : 'Listening... please speak...'
                         : isHi
-                        ? 'अपनी उम्र, व्यवसाय, आय या राज्य बताएं...'
+                        ? 'à¤…à¤ªà¤¨à¥€ à¤‰à¤®à¥à¤°, à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯, à¤†à¤¯ à¤¯à¤¾ à¤°à¤¾à¤œà¥à¤¯ à¤¬à¤¤à¤¾à¤à¤‚...'
                         : 'Type or speak your age, occupation, state, or annual income...'
                     }
-                    className={`w-full pl-3.5 pr-8 py-2.5 rounded-lg border text-xs sm:text-sm bg-[#F7F5EF]/30 focus:bg-[#FFFFFF] focus:outline-none focus:border-[#173F35] transition ${
+                    className={`w-full pl-3.5 pr-8 py-2.5 rounded-lg border text-xs sm:text-sm bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest transition ${
                       isListening
                         ? 'border-[#8E3030] bg-[#FCEEEE]/30'
-                        : 'border-[#E3E7E1]'
+                        : 'border-civic-border'
                     }`}
                   />
 
@@ -366,9 +366,9 @@ export default function AssistantPage() {
                     <button
                       type="button"
                       onClick={() => setInputText('')}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-[#69756D] hover:text-[#202923] text-xs font-bold"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-civic-muted hover:text-civic-text text-xs font-bold"
                     >
-                      ✕
+                      âœ•
                     </button>
                   )}
                 </div>
@@ -380,75 +380,75 @@ export default function AssistantPage() {
                   className={`p-2.5 rounded-lg transition flex items-center justify-center cursor-pointer shadow-xs ${
                     isListening
                       ? 'bg-[#8E3030] text-white animate-pulse'
-                      : 'bg-[#E8F0E8] hover:bg-[#dce8dc] text-[#173F35] border border-[#E3E7E1]'
+                      : 'bg-civic-sage hover:bg-[#dce8dc] text-civic-forest border border-civic-border'
                   }`}
                   title={
                     isListening
                       ? isHi
-                        ? 'माइक रोकें'
+                        ? 'à¤®à¤¾à¤‡à¤• à¤°à¥‹à¤•à¥‡à¤‚'
                         : 'Stop Recording'
                       : isHi
-                      ? 'बोलने के लिए माइक दबाएं'
+                      ? 'à¤¬à¥‹à¤²à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤®à¤¾à¤‡à¤• à¤¦à¤¬à¤¾à¤à¤‚'
                       : 'Click to Speak'
                   }
                   aria-label="Toggle voice input"
                 >
-                  {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4 text-[#2F6B52]" />}
+                  {isListening ? <MicOff className="w-4 h-4" /> : <Mic className="w-4 h-4 text-civic-green" />}
                 </button>
 
                 {/* Send Button */}
                 <button
                   type="submit"
                   disabled={!inputText.trim() || isSending}
-                  className="px-4 py-2.5 bg-[#173F35] hover:bg-[#2F6B52] text-white font-semibold rounded-lg transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-1.5 cursor-pointer shadow-xs text-xs sm:text-sm"
+                  className="px-4 py-2.5 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg transition disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-1.5 cursor-pointer shadow-xs text-xs sm:text-sm"
                   aria-label="Send message"
                 >
                   <Send className="w-3.5 h-3.5" />
-                  <span className="hidden sm:inline">{isHi ? 'भेजें' : 'Send'}</span>
+                  <span className="hidden sm:inline">{isHi ? 'à¤­à¥‡à¤œà¥‡à¤‚' : 'Send'}</span>
                 </button>
               </form>
 
               {/* Quick sample prompt chips */}
-              <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs text-[#69756D]">
-                <span className="font-medium text-[#202923]">{isHi ? 'उदाहरण:' : 'Sample:'}</span>
+              <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs text-civic-muted">
+                <span className="font-medium text-civic-text">{isHi ? 'à¤‰à¤¦à¤¾à¤¹à¤°à¤£:' : 'Sample:'}</span>
                 <button
                   type="button"
                   onClick={() =>
                     handleSendMessage(
                       isHi
-                        ? 'मैं उत्तर प्रदेश से एक 35 वर्षीय किसान हूँ, आय 1.5 लाख है'
+                        ? 'à¤®à¥ˆà¤‚ à¤‰à¤¤à¥à¤¤à¤° à¤ªà¥à¤°à¤¦à¥‡à¤¶ à¤¸à¥‡ à¤à¤• 35 à¤µà¤°à¥à¤·à¥€à¤¯ à¤•à¤¿à¤¸à¤¾à¤¨ à¤¹à¥‚à¤, à¤†à¤¯ 1.5 à¤²à¤¾à¤– à¤¹à¥ˆ'
                         : 'I am a 35 year old farmer from Uttar Pradesh with income 1.5 Lakh'
                     )
                   }
-                  className="px-2 py-0.5 rounded-md bg-[#F7F5EF] hover:bg-[#E8F0E8] text-[#202923] border border-[#E3E7E1] transition text-[11px]"
+                  className="px-2 py-0.5 rounded-md bg-civic-ivory hover:bg-civic-sage text-civic-text border border-civic-border transition text-[11px]"
                 >
-                  {isHi ? 'किसान (उम्र 35, यूपी)' : 'Farmer, age 35, UP'}
+                  {isHi ? 'à¤•à¤¿à¤¸à¤¾à¤¨ (à¤‰à¤®à¥à¤° 35, à¤¯à¥‚à¤ªà¥€)' : 'Farmer, age 35, UP'}
                 </button>
                 <button
                   type="button"
                   onClick={() =>
                     handleSendMessage(
                       isHi
-                        ? 'मेरी उम्र 21 वर्ष है, मैं कॉलेज छात्र हूँ'
+                        ? 'à¤®à¥‡à¤°à¥€ à¤‰à¤®à¥à¤° 21 à¤µà¤°à¥à¤· à¤¹à¥ˆ, à¤®à¥ˆà¤‚ à¤•à¥‰à¤²à¥‡à¤œ à¤›à¤¾à¤¤à¥à¤° à¤¹à¥‚à¤'
                         : 'I am a 21 year old college student'
                     )
                   }
-                  className="px-2 py-0.5 rounded-md bg-[#F7F5EF] hover:bg-[#E8F0E8] text-[#202923] border border-[#E3E7E1] transition text-[11px]"
+                  className="px-2 py-0.5 rounded-md bg-civic-ivory hover:bg-civic-sage text-civic-text border border-civic-border transition text-[11px]"
                 >
-                  {isHi ? 'छात्र (उम्र 21)' : 'Student, age 21'}
+                  {isHi ? 'à¤›à¤¾à¤¤à¥à¤° (à¤‰à¤®à¥à¤° 21)' : 'Student, age 21'}
                 </button>
                 <button
                   type="button"
                   onClick={() =>
                     handleSendMessage(
                       isHi
-                        ? 'मैं राजस्थान से एक 28 वर्षीय महिला हूँ'
+                        ? 'à¤®à¥ˆà¤‚ à¤°à¤¾à¤œà¤¸à¥à¤¥à¤¾à¤¨ à¤¸à¥‡ à¤à¤• 28 à¤µà¤°à¥à¤·à¥€à¤¯ à¤®à¤¹à¤¿à¤²à¤¾ à¤¹à¥‚à¤'
                         : 'I am a 28 year old woman from Rajasthan'
                     )
                   }
-                  className="px-2 py-0.5 rounded-md bg-[#F7F5EF] hover:bg-[#E8F0E8] text-[#202923] border border-[#E3E7E1] transition text-[11px]"
+                  className="px-2 py-0.5 rounded-md bg-civic-ivory hover:bg-civic-sage text-civic-text border border-civic-border transition text-[11px]"
                 >
-                  {isHi ? 'महिला (उम्र 28)' : 'Woman, age 28'}
+                  {isHi ? 'à¤®à¤¹à¤¿à¤²à¤¾ (à¤‰à¤®à¥à¤° 28)' : 'Woman, age 28'}
                 </button>
               </div>
             </div>
@@ -457,35 +457,35 @@ export default function AssistantPage() {
           {/* Right Panel: Extracted Profile & Scheme Matches (5 Cols) */}
           <div className="lg:col-span-5 flex flex-col gap-5">
             {/* Extracted Profile Card */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-4.5 shadow-xs">
-              <div className="flex items-center justify-between mb-3 border-b border-[#E3E7E1] pb-2.5">
+            <div className="bg-white rounded-xl border border-civic-border p-4.5 shadow-xs">
+              <div className="flex items-center justify-between mb-3 border-b border-civic-border pb-2.5">
                 <div className="flex items-center gap-2">
-                  <UserCheck className="w-4 h-4 text-[#2F6B52]" />
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#202923]">
-                    {isHi ? 'निकाला गया नागरिक विवरण' : 'Extracted Citizen Profile'}
+                  <UserCheck className="w-4 h-4 text-civic-green" />
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-civic-text">
+                    {isHi ? 'à¤¨à¤¿à¤•à¤¾à¤²à¤¾ à¤—à¤¯à¤¾ à¤¨à¤¾à¤—à¤°à¤¿à¤• à¤µà¤¿à¤µà¤°à¤£' : 'Extracted Citizen Profile'}
                   </h3>
                 </div>
-                <span className="text-[11px] font-semibold text-[#173F35] bg-[#E8F0E8] px-2 py-0.5 rounded-md border border-[#E3E7E1]">
-                  {profileCount} {isHi ? 'मान्य विवरण' : 'Attributes'}
+                <span className="text-[11px] font-semibold text-civic-forest bg-civic-sage px-2 py-0.5 rounded-md border border-civic-border">
+                  {profileCount} {isHi ? 'à¤®à¤¾à¤¨à¥à¤¯ à¤µà¤¿à¤µà¤°à¤£' : 'Attributes'}
                 </span>
               </div>
 
               {profileCount === 0 ? (
-                <div className="text-xs text-[#69756D] p-4 bg-[#F7F5EF]/60 rounded-lg text-center border border-[#E3E7E1]">
+                <div className="text-xs text-civic-muted p-4 bg-civic-ivory/60 rounded-lg text-center border border-civic-border">
                   <p>
                     {isHi
-                      ? 'अभी तक कोई विवरण नहीं निकाला गया है। बातचीत शुरू करें!'
+                      ? 'à¤…à¤­à¥€ à¤¤à¤• à¤•à¥‹à¤ˆ à¤µà¤¿à¤µà¤°à¤£ à¤¨à¤¹à¥€à¤‚ à¤¨à¤¿à¤•à¤¾à¤²à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆà¥¤ à¤¬à¤¾à¤¤à¤šà¥€à¤¤ à¤¶à¥à¤°à¥‚ à¤•à¤°à¥‡à¤‚!'
                       : 'No details extracted yet. Speak or type in the chat to begin.'}
                   </p>
                 </div>
               ) : (
                 <div className="grid grid-cols-2 gap-2 text-xs">
                   {Object.entries(profile).map(([key, val]) => (
-                    <div key={key} className="bg-[#F7F5EF] border border-[#E3E7E1] rounded-lg p-2.5">
-                      <span className="text-[#69756D] block text-[10px] uppercase font-semibold tracking-wider mb-0.5">
+                    <div key={key} className="bg-civic-ivory border border-civic-border rounded-lg p-2.5">
+                      <span className="text-civic-muted block text-[10px] uppercase font-semibold tracking-wider mb-0.5">
                         {key.replace(/_/g, ' ')}
                       </span>
-                      <span className="font-bold text-[#202923] text-xs sm:text-sm">
+                      <span className="font-bold text-civic-text text-xs sm:text-sm">
                         {typeof val === 'boolean' ? (val ? 'Yes' : 'No') : String(val)}
                       </span>
                     </div>
@@ -495,10 +495,10 @@ export default function AssistantPage() {
 
               {/* Missing Fields Guide */}
               {missingFields.length > 0 && (
-                <div className="mt-3 pt-3 border-t border-[#E3E7E1]">
+                <div className="mt-3 pt-3 border-t border-civic-border">
                   <div className="text-xs font-semibold text-[#9E6714] flex items-center gap-1.5 mb-2">
                     <HelpCircle className="w-3.5 h-3.5 text-[#9E6714]" />
-                    <span>{isHi ? 'सटीक मिलान हेतु अपेक्षित जानकारी:' : 'Missing Information For Full Matching:'}</span>
+                    <span>{isHi ? 'à¤¸à¤Ÿà¥€à¤• à¤®à¤¿à¤²à¤¾à¤¨ à¤¹à¥‡à¤¤à¥ à¤…à¤ªà¥‡à¤•à¥à¤·à¤¿à¤¤ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€:' : 'Missing Information For Full Matching:'}</span>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {missingFields.map((f) => (
@@ -515,22 +515,22 @@ export default function AssistantPage() {
             </div>
 
             {/* Scheme Eligibility Results Box */}
-            <div className="bg-[#FFFFFF] rounded-xl border border-[#E3E7E1] p-4.5 shadow-xs flex-1 flex flex-col">
-              <div className="flex items-center justify-between mb-3 border-b border-[#E3E7E1] pb-2.5">
+            <div className="bg-white rounded-xl border border-civic-border p-4.5 shadow-xs flex-1 flex flex-col">
+              <div className="flex items-center justify-between mb-3 border-b border-civic-border pb-2.5">
                 <div className="flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-[#2F6B52]" />
-                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#202923]">
-                    {isHi ? 'पात्रता परिणाम' : 'Live Eligibility Verdicts'}
+                  <ShieldCheck className="w-4 h-4 text-civic-green" />
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-civic-text">
+                    {isHi ? 'à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤ªà¤°à¤¿à¤£à¤¾à¤®' : 'Live Eligibility Verdicts'}
                   </h3>
                 </div>
               </div>
 
               {eligibleSchemes.length === 0 && needsInfoSchemes.length === 0 ? (
-                <div className="text-xs text-[#69756D] p-6 text-center my-auto bg-[#F7F5EF]/60 rounded-lg border border-[#E3E7E1]">
-                  <FileText className="w-7 h-7 text-[#69756D] mx-auto mb-2" />
+                <div className="text-xs text-civic-muted p-6 text-center my-auto bg-civic-ivory/60 rounded-lg border border-civic-border">
+                  <FileText className="w-7 h-7 text-civic-muted mx-auto mb-2" />
                   <p className="leading-relaxed">
                     {isHi
-                      ? 'अपनी जानकारी साझा करें, पात्र योजनाएं यहां प्रदर्शित होंगी।'
+                      ? 'à¤…à¤ªà¤¨à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤¸à¤¾à¤à¤¾ à¤•à¤°à¥‡à¤‚, à¤ªà¤¾à¤¤à¥à¤° à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ à¤¯à¤¹à¤¾à¤‚ à¤ªà¥à¤°à¤¦à¤°à¥à¤¶à¤¿à¤¤ à¤¹à¥‹à¤‚à¤—à¥€à¥¤'
                       : 'Provide your details to view matched verified schemes.'}
                   </p>
                 </div>
@@ -543,24 +543,24 @@ export default function AssistantPage() {
                       className="border border-[#C8E6D3] bg-[#EAF4EE] rounded-lg p-3"
                     >
                       <div className="flex items-center justify-between gap-2 mb-1">
-                        <span className="text-xs font-bold text-[#173F35] leading-snug">
+                        <span className="text-xs font-bold text-civic-forest leading-snug">
                           {isHi ? item.schemeTitleHi : item.schemeTitleEn}
                         </span>
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-[#173F35] text-white flex items-center gap-1 shrink-0">
-                          <CheckCircle2 className="w-3 h-3 text-[#D99A42]" />
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-civic-forest text-white flex items-center gap-1 shrink-0">
+                          <CheckCircle2 className="w-3 h-3 text-civic-saffron" />
                           {t('eligibleBadge')}
                         </span>
                       </div>
-                      <p className="text-[11px] text-[#2F6B52] mb-2 font-medium">
+                      <p className="text-[11px] text-civic-green mb-2 font-medium">
                         {isHi
-                          ? `सभी ${item.passedCriteria.length} अनिवार्य शर्तें पूरी हुईं`
+                          ? `à¤¸à¤­à¥€ ${item.passedCriteria.length} à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯ à¤¶à¤°à¥à¤¤à¥‡à¤‚ à¤ªà¥‚à¤°à¥€ à¤¹à¥à¤ˆà¤‚`
                           : `Satisfies all ${item.passedCriteria.length} mandatory criteria`}
                       </p>
                       <Link
                         to={`/schemes/${encodeURIComponent(item.schemeCode)}`}
-                        className="text-xs font-semibold text-[#173F35] hover:underline inline-flex items-center gap-1"
+                        className="text-xs font-semibold text-civic-forest hover:underline inline-flex items-center gap-1"
                       >
-                        <span>{isHi ? 'दिशा-निर्देश देखें' : 'View Guidelines'}</span>
+                        <span>{isHi ? 'à¤¦à¤¿à¤¶à¤¾-à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶ à¤¦à¥‡à¤–à¥‡à¤‚' : 'View Guidelines'}</span>
                         <ChevronRight className="w-3 h-3" />
                       </Link>
                     </div>
@@ -582,7 +582,7 @@ export default function AssistantPage() {
                       </div>
                       <p className="text-[11px] text-[#9E6714]/90">
                         {isHi
-                          ? `अपेक्षित: ${item.unknownCriteria.map((c) => c.labelHi || c.field).join(', ')}`
+                          ? `à¤…à¤ªà¥‡à¤•à¥à¤·à¤¿à¤¤: ${item.unknownCriteria.map((c) => c.labelHi || c.field).join(', ')}`
                           : `Needs: ${item.unknownCriteria.map((c) => c.labelEn || c.field).join(', ')}`}
                       </p>
                     </div>
