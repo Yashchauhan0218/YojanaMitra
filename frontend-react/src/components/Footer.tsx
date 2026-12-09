@@ -24,11 +24,11 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-bold text-white block mb-0.5">
-                  {isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨' : 'Deterministic Rule Engine'}
+                  {isHi ? 'सत्यापित नियम इंजन' : 'Deterministic Rule Engine'}
                 </span>
                 <span className="text-civic-sage/70">
                   {isHi
-                    ? 'à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤†à¤•à¤²à¤¨ à¤¨à¤¿à¤¯à¤®à¥‹à¤‚ à¤ªà¤° à¤†à¤§à¤¾à¤°à¤¿à¤¤ à¤¹à¥ˆ'
+                    ? 'पात्रता आकलन नियमों पर आधारित है'
                     : 'Zero-hallucination logic matching verified criteria'}
                 </span>
               </div>
@@ -40,11 +40,11 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-bold text-white block mb-0.5">
-                  {isHi ? 'à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¸à¥à¤°à¥‹à¤¤' : 'Official Portals'}
+                  {isHi ? 'आधिकारिक सरकारी स्रोत' : 'Official Portals'}
                 </span>
                 <span className="text-civic-sage/70">
                   {isHi
-                    ? 'myScheme à¤µ à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯à¥‹à¤‚ à¤¸à¥‡ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤'
+                    ? 'myScheme व मंत्रालयों से सत्यापित'
                     : 'Grounded in myScheme and Ministerial Gazettes'}
                 </span>
               </div>
@@ -56,11 +56,11 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-bold text-white block mb-0.5">
-                  {isHi ? 'à¤¨à¤¾à¤—à¤°à¤¿à¤• à¤¡à¤¿à¤œà¤¿à¤Ÿà¤² à¤¸à¥‡à¤µà¤¾' : 'Public Digital Good'}
+                  {isHi ? 'नागरिक डिजिटल सेवा' : 'Public Digital Good'}
                 </span>
                 <span className="text-civic-sage/70">
                   {isHi
-                    ? 'à¤¨à¤¿à¤ƒà¤¶à¥à¤²à¥à¤• à¤µ à¤ªà¤¾à¤°à¤¦à¤°à¥à¤¶à¥€ à¤¸à¥‚à¤šà¤¨à¤¾ à¤¸à¥‡à¤µà¤¾'
+                    ? 'निःशुल्क व पारदर्शी सूचना सेवा'
                     : 'Non-commercial public information service'}
                 </span>
               </div>
@@ -72,11 +72,11 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-bold text-white block mb-0.5">
-                  {isHi ? 'à¤ªà¥‚à¤°à¥à¤£ à¤¡à¥‡à¤Ÿà¤¾ à¤¸à¤‚à¤ªà¥à¤°à¤­à¥à¤¤à¤¾' : 'Citizen Privacy'}
+                  {isHi ? 'पूर्ण डेटा संप्रभुता' : 'Citizen Privacy'}
                 </span>
                 <span className="text-civic-sage/70">
                   {isHi
-                    ? 'à¤•à¥‹à¤ˆ à¤µà¥à¤¯à¤•à¥à¤¤à¤¿à¤—à¤¤ à¤¡à¥‡à¤Ÿà¤¾ à¤¬à¥‡à¤šà¤¾ à¤¨à¤¹à¥€à¤‚ à¤œà¤¾à¤¤à¤¾'
+                    ? 'कोई व्यक्तिगत डेटा बेचा नहीं जाता'
                     : 'No tracking or monetization of personal data'}
                 </span>
               </div>
@@ -92,20 +92,20 @@ export default function Footer() {
           <div className="md:col-span-2 space-y-3">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-lg bg-civic-green text-white flex items-center justify-center font-bold text-sm">
-                à¤¯M
+                यM
               </div>
               <div>
                 <span className="text-lg font-bold tracking-tight text-white block">
                   Yojana<span className="text-civic-saffron">Mitra</span>
                 </span>
                 <span className="text-[11px] text-civic-sage/70">
-                  {isHi ? 'à¤°à¤¾à¤·à¥à¤Ÿà¥à¤°à¥€à¤¯ à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾ à¤¸à¥‚à¤šà¤¨à¤¾ à¤®à¤‚à¤š' : 'National Welfare Guidance Platform'}
+                  {isHi ? 'राष्ट्रीय सरकारी योजना सूचना मंच' : 'National Welfare Guidance Platform'}
                 </span>
               </div>
             </div>
             <p className="text-civic-sage/80 text-xs sm:text-sm leading-relaxed max-w-md">
               {isHi
-                ? 'à¤¯à¥‹à¤œà¤¨à¤¾à¤®à¤¿à¤¤à¥à¤° à¤­à¤¾à¤°à¤¤ à¤•à¥‡ à¤¨à¤¾à¤—à¤°à¤¿à¤•à¥‹à¤‚ à¤•à¥‹ à¤•à¥‡à¤‚à¤¦à¥à¤° à¤à¤µà¤‚ à¤°à¤¾à¤œà¥à¤¯ à¤¸à¤°à¤•à¤¾à¤°à¥‹à¤‚ à¤•à¥€ à¤•à¤²à¥à¤¯à¤¾à¤£à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¥€ à¤ªà¤¾à¤°à¤¦à¤°à¥à¤¶à¥€ à¤µ à¤¸à¤Ÿà¥€à¤• à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤ªà¥à¤°à¤¦à¤¾à¤¨ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤'
+                ? 'योजनामित्र भारत के नागरिकों को केंद्र एवं राज्य सरकारों की कल्याणकारी योजनाओं की पारदर्शी व सटीक जानकारी प्रदान करता है।'
                 : 'YojanaMitra assists citizens in discovering welfare benefits and evaluating deterministic eligibility across verified Indian Central and State Government schemes.'}
             </p>
           </div>
@@ -113,7 +113,7 @@ export default function Footer() {
           {/* Quick Navigation */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-civic-saffron mb-3">
-              {isHi ? 'à¤¤à¥à¤µà¤°à¤¿à¤¤ à¤²à¤¿à¤‚à¤•' : 'Quick Links'}
+              {isHi ? 'त्वरित लिंक' : 'Quick Links'}
             </h4>
             <ul className="space-y-2 text-xs text-civic-sage/80">
               <li>
@@ -147,7 +147,7 @@ export default function Footer() {
           {/* Official Portals */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-civic-saffron mb-3">
-              {isHi ? 'à¤¸à¤‚à¤¬à¤¦à¥à¤§ à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤ªà¥‹à¤°à¥à¤Ÿà¤²' : 'Official Portals'}
+              {isHi ? 'संबद्ध आधिकारिक पोर्टल' : 'Official Portals'}
             </h4>
             <ul className="space-y-2 text-xs text-civic-sage/80">
               <li>
@@ -209,16 +209,16 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-civic-green/30 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-civic-sage/60 gap-4">
-          <p>Â© 2026 YojanaMitra. Grounded in Public Official Data.</p>
+          <p>© 2026 YojanaMitra. Grounded in Public Official Data.</p>
           <div className="flex items-center gap-4">
             <Link to="/about" className="hover:text-white transition">
               RTI & Transparency
             </Link>
-            <span>â€¢</span>
+            <span>•</span>
             <Link to="/about" className="hover:text-white transition">
               Privacy Standards
             </Link>
-            <span>â€¢</span>
+            <span>•</span>
             <span>Non-Commercial Civic Platform</span>
           </div>
         </div>

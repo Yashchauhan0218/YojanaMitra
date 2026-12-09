@@ -48,7 +48,7 @@ export default function AdminPage() {
   const [critOperator, setCritOperator] = useState('gte');
   const [critValue, setCritValue] = useState('18');
   const [critLabelEn, setCritLabelEn] = useState('Minimum age 18');
-  const [critLabelHi, setCritLabelHi] = useState('à¤¨à¥à¤¯à¥‚à¤¨à¤¤à¤® à¤†à¤¯à¥ 18 à¤µà¤°à¥à¤·');
+  const [critLabelHi, setCritLabelHi] = useState('न्यूनतम आयु 18 वर्ष');
 
   const loadAdminData = async () => {
     setStatusMessage(null);
@@ -155,11 +155,11 @@ export default function AdminPage() {
             </div>
             <div>
               <h1 className="text-lg font-bold text-civic-text tracking-tight">
-                {isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤à¤µà¤‚ à¤¯à¥‹à¤œà¤¨à¤¾ à¤ªà¥à¤°à¤¬à¤‚à¤§à¤¨' : 'Civic Admin & Scheme Management'}
+                {isHi ? 'प्रशासन एवं योजना प्रबंधन' : 'Civic Admin & Scheme Management'}
               </h1>
               <p className="text-xs text-civic-muted">
                 {isHi
-                  ? 'à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¤¾ à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨, à¤¸à¤‚à¤ªà¤¾à¤¦à¤¨ à¤à¤µà¤‚ à¤‘à¤¡à¤¿à¤Ÿ à¤Ÿà¥à¤°à¥‡à¤²'
+                  ? 'सरकारी योजनाओं का प्रकाशन, संपादन एवं ऑडिट ट्रेल'
                   : 'Authenticated public record governance & deterministic criteria'}
               </p>
             </div>
@@ -172,13 +172,13 @@ export default function AdminPage() {
                 className="px-3.5 py-2 bg-civic-forest hover:bg-civic-green text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer shadow-xs"
               >
                 <PlusCircle className="w-3.5 h-3.5" />
-                <span>{isHi ? 'à¤¨à¤ˆ à¤¯à¥‹à¤œà¤¨à¤¾ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚' : 'Add Scheme'}</span>
+                <span>{isHi ? 'नई योजना जोड़ें' : 'Add Scheme'}</span>
               </button>
               <button
                 onClick={handleLogout}
                 className="px-3 py-2 border border-civic-border bg-white hover:bg-[#FCEEEE] hover:text-[#8E3030] text-civic-text rounded-lg text-xs font-semibold transition cursor-pointer"
               >
-                {isHi ? 'à¤²à¥‰à¤—à¤†à¤‰à¤Ÿ' : 'Log Out'}
+                {isHi ? 'लॉगआउट' : 'Log Out'}
               </button>
             </div>
           )}
@@ -198,11 +198,11 @@ export default function AdminPage() {
               <Lock className="w-5 h-5" />
             </div>
             <h2 className="text-base font-bold text-civic-text mb-1">
-              {isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤ªà¥à¤°à¤®à¤¾à¤£à¥€à¤•à¤°à¤£ à¤†à¤µà¤¶à¥à¤¯à¤•' : 'Admin Authorization Required'}
+              {isHi ? 'प्रशासन प्रमाणीकरण आवश्यक' : 'Admin Authorization Required'}
             </h2>
             <p className="text-xs text-civic-muted mb-5 leading-relaxed">
               {isHi
-                ? 'à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¥‡ à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨ à¤”à¤° à¤¸à¤‚à¤¶à¥‹à¤§à¤¨ à¤•à¥‡ à¤²à¤¿à¤ à¤¬à¥ˆà¤•à¤à¤‚à¤¡ ADMIN_API_KEY à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚à¥¤'
+                ? 'योजनाओं के प्रकाशन और संशोधन के लिए बैकएंड ADMIN_API_KEY दर्ज करें।'
                 : 'Enter your server ADMIN_API_KEY to unlock scheme management operations.'}
             </p>
 
@@ -224,7 +224,7 @@ export default function AdminPage() {
                 className="w-full py-2.5 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
               >
                 <KeyRound className="w-3.5 h-3.5" />
-                <span>{isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤•à¤°à¥‡à¤‚ à¤à¤µà¤‚ à¤ªà¥à¤°à¤µà¥‡à¤¶ à¤•à¤°à¥‡à¤‚' : 'Authorize & Enter'}</span>
+                <span>{isHi ? 'सत्यापित करें एवं प्रवेश करें' : 'Authorize & Enter'}</span>
               </button>
             </form>
           </div>
@@ -234,14 +234,14 @@ export default function AdminPage() {
             <div className="bg-white rounded-xl border border-civic-border overflow-hidden shadow-xs">
               <div className="p-4 sm:p-5 border-b border-civic-border flex items-center justify-between">
                 <h2 className="font-bold text-civic-text text-sm">
-                  {isHi ? 'à¤ªà¤‚à¤œà¥€à¤•à¥ƒà¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤à¤‚ (à¤ªà¥à¤°à¤•à¤¾à¤¶à¤¨ à¤¸à¥à¤¥à¤¿à¤¤à¤¿)' : 'Registered Schemes (Publishing Status)'}
+                  {isHi ? 'पंजीकृत योजनाएं (प्रकाशन स्थिति)' : 'Registered Schemes (Publishing Status)'}
                 </h2>
                 <button
                   onClick={loadAdminData}
                   className="text-xs text-civic-forest hover:underline flex items-center gap-1 font-semibold cursor-pointer"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
-                  <span>{isHi ? 'à¤¤à¤¾à¤œà¤¼à¤¾ à¤•à¤°à¥‡à¤‚' : 'Refresh'}</span>
+                  <span>{isHi ? 'ताज़ा करें' : 'Refresh'}</span>
                 </button>
               </div>
 
@@ -317,12 +317,12 @@ export default function AdminPage() {
             <div className="bg-white rounded-xl border border-civic-border p-5 shadow-xs">
               <h2 className="font-bold text-civic-text text-sm mb-3 flex items-center gap-2">
                 <Clock className="w-4 h-4 text-civic-green" />
-                <span>{isHi ? 'à¤ªà¥à¤°à¤¶à¤¾à¤¸à¤¨ à¤‘à¤¡à¤¿à¤Ÿ à¤²à¥‰à¤—à¥à¤¸' : 'Administrative Audit Logs'}</span>
+                <span>{isHi ? 'प्रशासन ऑडिट लॉग्स' : 'Administrative Audit Logs'}</span>
               </h2>
 
               {auditLogs.length === 0 ? (
                 <div className="text-xs text-civic-muted italic p-4 text-center bg-civic-ivory/60 rounded-lg border border-civic-border">
-                  {isHi ? 'à¤…à¤­à¥€ à¤¤à¤• à¤•à¥‹à¤ˆ à¤‘à¤¡à¤¿à¤Ÿ à¤²à¥‰à¤— à¤°à¤¿à¤•à¥‰à¤°à¥à¤¡ à¤¨à¤¹à¥€à¤‚ à¤¹à¥à¤† à¤¹à¥ˆà¥¤' : 'No audit records logged yet.'}
+                  {isHi ? 'अभी तक कोई ऑडिट लॉग रिकॉर्ड नहीं हुआ है।' : 'No audit records logged yet.'}
                 </div>
               ) : (
                 <div className="divide-y divide-civic-border text-xs">
@@ -351,13 +351,13 @@ export default function AdminPage() {
             <div className="bg-white rounded-xl max-w-2xl w-full p-6 max-h-[90vh] overflow-y-auto shadow-lg border border-civic-border">
               <div className="flex items-center justify-between mb-4 border-b border-civic-border pb-3">
                 <h3 className="text-base font-bold text-civic-text">
-                  {isHi ? 'à¤¨à¤ˆ à¤¯à¥‹à¤œà¤¨à¤¾ à¤œà¥‹à¤¡à¤¼à¥‡à¤‚ (à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤µà¤¿à¤µà¤°à¤£)' : 'Add Verified Government Scheme'}
+                  {isHi ? 'नई योजना जोड़ें (सत्यापित विवरण)' : 'Add Verified Government Scheme'}
                 </h3>
                 <button
                   onClick={() => setShowAddModal(false)}
                   className="text-civic-muted hover:text-civic-text text-xs font-bold"
                 >
-                  âœ•
+                  ✕
                 </button>
               </div>
 
@@ -410,7 +410,7 @@ export default function AdminPage() {
                       required
                       value={newTitleHi}
                       onChange={(e) => setNewTitleHi(e.target.value)}
-                      placeholder="e.g. à¤ªà¥à¤°à¤§à¤¾à¤¨à¤®à¤‚à¤¤à¥à¤°à¥€ à¤†à¤µà¤¾à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾"
+                      placeholder="e.g. प्रधानमंत्री आवास योजना"
                       className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
@@ -435,7 +435,7 @@ export default function AdminPage() {
                     rows={2}
                     value={newSummaryHi}
                     onChange={(e) => setNewSummaryHi(e.target.value)}
-                    placeholder="à¤¸à¤°à¤² à¤¹à¤¿à¤‚à¤¦à¥€ à¤¸à¤¾à¤°à¤¾à¤‚à¤¶..."
+                    placeholder="सरल हिंदी सारांश..."
                     className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                   />
                 </div>
@@ -448,7 +448,7 @@ export default function AdminPage() {
                       required
                       value={newBenefitsEn}
                       onChange={(e) => setNewBenefitsEn(e.target.value)}
-                      placeholder="e.g. â‚¹1,20,000 for housing construction"
+                      placeholder="e.g. ₹1,20,000 for housing construction"
                       className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>
@@ -459,7 +459,7 @@ export default function AdminPage() {
                       required
                       value={newBenefitsHi}
                       onChange={(e) => setNewBenefitsHi(e.target.value)}
-                      placeholder="e.g. à¤†à¤µà¤¾à¤¸ à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£ à¤¹à¥‡à¤¤à¥ â‚¹1,20,000"
+                      placeholder="e.g. आवास निर्माण हेतु ₹1,20,000"
                       className="w-full p-2 border border-civic-border rounded-lg bg-civic-ivory/30 focus:bg-white focus:outline-none focus:border-civic-forest"
                     />
                   </div>

@@ -40,17 +40,17 @@ export default function Navbar() {
             <span className="w-1.5 h-1.5 rounded-full bg-civic-saffron" />
             <span className="font-medium tracking-wide">
               {language === 'hi'
-                ? 'à¤­à¤¾à¤°à¤¤ à¤¸à¤°à¤•à¤¾à¤° à¤à¤µà¤‚ à¤°à¤¾à¤œà¥à¤¯ à¤¸à¤°à¤•à¤¾à¤°à¥‹à¤‚ à¤•à¥€ à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¤¾ à¤¨à¤¾à¤—à¤°à¤¿à¤• à¤¸à¥‚à¤šà¤¨à¤¾ à¤®à¤‚à¤š'
-                : 'National Civic Welfare Platform â€¢ Grounded in Official Portals'}
+                ? 'भारत सरकार एवं राज्य सरकारों की प्रमाणित योजनाओं का नागरिक सूचना मंच'
+                : 'National Civic Welfare Platform • Grounded in Official Portals'}
             </span>
           </div>
           <div className="hidden md:flex items-center gap-3 text-civic-sage/80 text-[11px]">
             <span className="flex items-center gap-1 font-semibold text-civic-sage">
               <CheckCircle className="w-3.5 h-3.5 text-civic-saffron" />
-              {language === 'hi' ? '100% à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤ à¤¨à¤¿à¤¯à¤®' : 'Verified Rule-Engine'}
+              {language === 'hi' ? '100% सत्यापित नियम' : 'Verified Rule-Engine'}
             </span>
             <span className="text-civic-sage/40">|</span>
-            <span>myScheme â€¢ data.gov.in</span>
+            <span>myScheme • data.gov.in</span>
           </div>
         </div>
       </div>
@@ -61,7 +61,7 @@ export default function Navbar() {
           {/* Logo & Civic Identity */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-9 h-9 rounded-lg bg-civic-forest text-white flex items-center justify-center font-bold text-base shadow-xs group-hover:bg-civic-green transition-colors">
-              <span className="tracking-tight">à¤¯M</span>
+              <span className="tracking-tight">यM</span>
             </div>
 
             <div className="flex flex-col">
@@ -70,12 +70,12 @@ export default function Navbar() {
                   Yojana<span className="text-civic-forest">Mitra</span>
                 </span>
                 <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-civic-sage text-civic-forest border border-civic-border">
-                  {language === 'hi' ? 'à¤¨à¤¾à¤—à¤°à¤¿à¤• à¤¸à¥‡à¤µà¤¾' : 'Civic Portal'}
+                  {language === 'hi' ? 'नागरिक सेवा' : 'Civic Portal'}
                 </span>
               </div>
               <span className="text-[11px] text-civic-muted font-normal hidden sm:block">
                 {language === 'hi'
-                  ? 'à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾à¤“à¤‚ à¤•à¥€ à¤¸à¤¹à¥€ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€, à¤†à¤¸à¤¾à¤¨à¥€ à¤¸à¥‡'
+                  ? 'सरकारी योजनाओं की सही जानकारी, आसानी से'
                   : 'Transparent Public Welfare Discovery'}
               </span>
             </div>
@@ -111,7 +111,7 @@ export default function Navbar() {
               className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold text-white bg-civic-forest hover:bg-civic-green active:scale-98 transition shadow-xs"
             >
               <Bot className="w-3.5 h-3.5 text-civic-saffron" />
-              <span>{language === 'hi' ? 'à¤µà¥‰à¤‡à¤¸ à¤µ à¤à¤†à¤ˆ à¤¸à¤¹à¤¾à¤¯à¤•' : 'Voice Assistant'}</span>
+              <span>{language === 'hi' ? 'वॉइस व एआई सहायक' : 'Voice Assistant'}</span>
             </Link>
 
             {/* Language Switcher */}
@@ -121,7 +121,7 @@ export default function Navbar() {
               className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-civic-border bg-white hover:bg-civic-ivory text-civic-text text-xs font-semibold transition cursor-pointer"
             >
               <Languages className="w-3.5 h-3.5 text-civic-green" />
-              <span>{language === 'hi' ? 'English' : 'à¤¹à¤¿à¤‚à¤¦à¥€'}</span>
+              <span>{language === 'hi' ? 'English' : 'हिंदी'}</span>
             </button>
 
             {/* Mobile Menu Button */}

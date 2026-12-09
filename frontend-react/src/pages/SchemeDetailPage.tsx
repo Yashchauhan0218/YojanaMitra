@@ -117,7 +117,7 @@ export default function SchemeDetailPage() {
         <div className="space-y-3">
           <div className="w-8 h-8 border-2 border-civic-forest border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-xs text-civic-muted font-medium">
-            {isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¤¾ à¤µà¤¿à¤µà¤°à¤£ à¤²à¥‹à¤¡ à¤¹à¥‹ à¤°à¤¹à¤¾ à¤¹à¥ˆ...' : 'Loading verified scheme details...'}
+            {isHi ? 'प्रमाणित योजना का विवरण लोड हो रहा है...' : 'Loading verified scheme details...'}
           </p>
         </div>
       </div>
@@ -130,14 +130,14 @@ export default function SchemeDetailPage() {
         <div className="bg-white border border-civic-border rounded-xl p-8 max-w-md w-full shadow-xs">
           <XCircle className="w-10 h-10 text-[#8E3030] mx-auto mb-3" />
           <h2 className="text-lg font-bold text-civic-text mb-1">
-            {isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¥€' : 'Scheme Not Found'}
+            {isHi ? 'योजना नहीं मिली' : 'Scheme Not Found'}
           </h2>
           <p className="text-xs text-civic-muted mb-5">{error || 'Requested scheme does not exist.'}</p>
           <Link
             to="/schemes"
             className="inline-flex px-4 py-2 bg-civic-forest hover:bg-civic-green text-white font-semibold rounded-lg text-xs transition"
           >
-            {isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤•à¤¾ à¤ªà¤° à¤µà¤¾à¤ªà¤¸ à¤œà¤¾à¤à¤‚' : 'Back to Directory'}
+            {isHi ? 'योजना निर्देशिका पर वापस जाएं' : 'Back to Directory'}
           </Link>
         </div>
       </div>
@@ -159,7 +159,7 @@ export default function SchemeDetailPage() {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-civic-forest hover:text-civic-green mb-5 transition"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>{isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶à¤¿à¤•à¤¾ à¤ªà¤° à¤µà¤¾à¤ªà¤¸' : 'Back to Directory'}</span>
+          <span>{isHi ? 'योजना निर्देशिका पर वापस' : 'Back to Directory'}</span>
         </Link>
 
         {/* Scheme Header Card (Civic Editorial Authority Card) */}
@@ -179,7 +179,7 @@ export default function SchemeDetailPage() {
               <span>
                 {scheme.level === 'CENTRAL'
                   ? isHi
-                    ? 'à¤•à¥‡à¤‚à¤¦à¥à¤°à¥€à¤¯ à¤¸à¤°à¤•à¤¾à¤°'
+                    ? 'केंद्रीय सरकार'
                     : 'Central Government'
                   : scheme.state}
               </span>
@@ -202,7 +202,7 @@ export default function SchemeDetailPage() {
                 rel="noopener noreferrer"
                 className="px-4 py-2 rounded-lg bg-civic-forest hover:bg-civic-green text-white font-semibold text-xs transition flex items-center gap-1.5 shadow-xs"
               >
-                <span>{isHi ? 'à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤†à¤µà¥‡à¤¦à¤¨ à¤ªà¥‹à¤°à¥à¤Ÿà¤²' : 'Official Application Portal'}</span>
+                <span>{isHi ? 'आधिकारिक आवेदन पोर्टल' : 'Official Application Portal'}</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}
@@ -213,14 +213,14 @@ export default function SchemeDetailPage() {
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-lg border border-civic-border bg-white hover:bg-civic-ivory text-civic-text font-semibold text-xs transition flex items-center gap-1.5"
             >
-              <span>{isHi ? 'à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯ à¤¦à¤¿à¤¶à¤¾à¤¨à¤¿à¤°à¥à¤¦à¥‡à¤¶' : 'Ministry Guidelines'}</span>
+              <span>{isHi ? 'मंत्रालय दिशानिर्देश' : 'Ministry Guidelines'}</span>
               <ExternalLink className="w-3.5 h-3.5 text-civic-muted" />
             </a>
 
             <div className="ml-auto text-xs text-civic-muted flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5" />
               <span>
-                {isHi ? 'à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¨ à¤¤à¤¿à¤¥à¤¿:' : 'Verified on:'}{' '}
+                {isHi ? 'सत्यापन तिथि:' : 'Verified on:'}{' '}
                 {new Date(scheme.verifiedAt).toLocaleDateString()}
               </span>
             </div>
@@ -235,7 +235,7 @@ export default function SchemeDetailPage() {
             <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
               <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-civic-green" />
-                <span>{isHi ? 'à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥‡ à¤ªà¥à¤°à¤®à¥à¤– à¤²à¤¾à¤­ à¤à¤µà¤‚ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾' : 'Key Scheme Benefits & Assistance'}</span>
+                <span>{isHi ? 'योजना के प्रमुख लाभ एवं सहायता' : 'Key Scheme Benefits & Assistance'}</span>
               </h2>
               <div className="bg-civic-ivory border border-civic-border rounded-lg p-4 text-xs sm:text-sm text-civic-text leading-relaxed font-medium">
                 {benefits}
@@ -246,7 +246,7 @@ export default function SchemeDetailPage() {
             <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
               <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
                 <FileText className="w-4 h-4 text-civic-green" />
-                <span>{isHi ? 'à¤µà¤¿à¤¸à¥à¤¤à¥ƒà¤¤ à¤µà¤¿à¤µà¤°à¤£ à¤à¤µà¤‚ à¤‰à¤¦à¥à¤¦à¥‡à¤¶à¥à¤¯' : 'Detailed Overview & Objectives'}</span>
+                <span>{isHi ? 'विस्तृत विवरण एवं उद्देश्य' : 'Detailed Overview & Objectives'}</span>
               </h2>
               <p className="text-xs sm:text-sm text-civic-text/90 leading-relaxed whitespace-pre-line font-normal">
                 {details}
@@ -257,7 +257,7 @@ export default function SchemeDetailPage() {
             <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
               <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
                 <Scale className="w-4 h-4 text-civic-green" />
-                <span>{isHi ? 'à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¶à¤°à¥à¤¤à¥‡à¤‚ (à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨)' : 'Mandatory Eligibility Criteria'}</span>
+                <span>{isHi ? 'अनिवार्य पात्रता शर्तें (नियम इंजन)' : 'Mandatory Eligibility Criteria'}</span>
               </h2>
 
               {scheme.criteria && scheme.criteria.length > 0 ? (
@@ -276,14 +276,14 @@ export default function SchemeDetailPage() {
                         </span>
                       </div>
                       <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-civic-sage text-civic-forest border border-civic-border shrink-0">
-                        {isHi ? 'à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯' : 'Mandatory'}
+                        {isHi ? 'अनिवार्य' : 'Mandatory'}
                       </span>
                     </div>
                   ))}
                 </div>
               ) : (
                 <p className="text-xs text-civic-muted italic">
-                  {isHi ? 'à¤¸à¤¾à¤°à¥à¤µà¤­à¥Œà¤®à¤¿à¤• à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤²à¤¾à¤—à¥‚ à¤¹à¥ˆà¥¤' : 'Universal public eligibility applies.'}
+                  {isHi ? 'सार्वभौमिक पात्रता लागू है।' : 'Universal public eligibility applies.'}
                 </p>
               )}
             </div>
@@ -293,7 +293,7 @@ export default function SchemeDetailPage() {
               <div className="bg-white rounded-xl border border-civic-border p-5 sm:p-6 shadow-xs">
                 <h2 className="text-base font-bold text-civic-text mb-3 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-civic-green" />
-                  <span>{isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤¸à¥à¤°à¥‹à¤¤' : 'Official Data Sources'}</span>
+                  <span>{isHi ? 'प्रमाणित सरकारी स्रोत' : 'Official Data Sources'}</span>
                 </h2>
                 <div className="space-y-2">
                   {scheme.sources.map((src, i) => (
@@ -324,19 +324,19 @@ export default function SchemeDetailPage() {
               <div className="flex items-center gap-2 mb-1">
                 <Sparkles className="w-4 h-4 text-civic-saffron" />
                 <h3 className="text-base font-bold text-civic-text">
-                  {isHi ? 'à¤¤à¥à¤µà¤°à¤¿à¤¤ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤š' : 'Check Your Eligibility'}
+                  {isHi ? 'त्वरित पात्रता जांच' : 'Check Your Eligibility'}
                 </h3>
               </div>
               <p className="text-xs text-civic-muted mb-4 leading-relaxed font-normal">
                 {isHi
-                  ? 'à¤…à¤ªà¤¨à¤¾ à¤µà¤¿à¤µà¤°à¤£ à¤¦à¤°à¥à¤œ à¤•à¤°à¥‡à¤‚ à¤”à¤° à¤¨à¤¿à¤¯à¤® à¤‡à¤‚à¤œà¤¨ à¤¸à¥‡ à¤¤à¥à¤°à¤‚à¤¤ à¤…à¤ªà¤¨à¥€ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤šà¥‡à¤‚à¥¤'
+                  ? 'अपना विवरण दर्ज करें और नियम इंजन से तुरंत अपनी पात्रता जांचें।'
                   : 'Enter your basic details to test deterministic rule compliance instantly.'}
               </p>
 
               <form onSubmit={handleQuickCheck} className="space-y-3">
                 <div>
                   <label className="block text-xs font-semibold text-civic-text mb-1">
-                    {isHi ? 'à¤†à¤ªà¤•à¥€ à¤†à¤¯à¥ (Age in Years)' : 'Age (Years)'}
+                    {isHi ? 'आपकी आयु (Age in Years)' : 'Age (Years)'}
                   </label>
                   <input
                     type="number"
@@ -349,41 +349,41 @@ export default function SchemeDetailPage() {
 
                 <div>
                   <label className="block text-xs font-semibold text-civic-text mb-1">
-                    {isHi ? 'à¤²à¤¿à¤‚à¤— (Gender)' : 'Gender'}
+                    {isHi ? 'लिंग (Gender)' : 'Gender'}
                   </label>
                   <select
                     value={userGender}
                     onChange={(e) => setUserGender(e.target.value)}
                     className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text"
                   >
-                    <option value="">{isHi ? 'à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚' : 'Select'}</option>
-                    <option value="MALE">{isHi ? 'à¤ªà¥à¤°à¥à¤· (Male)' : 'Male'}</option>
-                    <option value="FEMALE">{isHi ? 'à¤®à¤¹à¤¿à¤²à¤¾ (Female)' : 'Female'}</option>
-                    <option value="OTHER">{isHi ? 'à¤…à¤¨à¥à¤¯ (Other)' : 'Other'}</option>
+                    <option value="">{isHi ? 'चयन करें' : 'Select'}</option>
+                    <option value="MALE">{isHi ? 'पुरुष (Male)' : 'Male'}</option>
+                    <option value="FEMALE">{isHi ? 'महिला (Female)' : 'Female'}</option>
+                    <option value="OTHER">{isHi ? 'अन्य (Other)' : 'Other'}</option>
                   </select>
                 </div>
 
                 <div>
                   <label className="block text-xs font-semibold text-civic-text mb-1">
-                    {isHi ? 'à¤µà¥à¤¯à¤µà¤¸à¤¾à¤¯ (Occupation)' : 'Occupation'}
+                    {isHi ? 'व्यवसाय (Occupation)' : 'Occupation'}
                   </label>
                   <select
                     value={userOccupation}
                     onChange={(e) => setUserOccupation(e.target.value)}
                     className="w-full px-3 py-2 rounded-lg border border-civic-border text-xs focus:outline-none focus:border-civic-forest bg-civic-ivory/30 focus:bg-white text-civic-text"
                   >
-                    <option value="">{isHi ? 'à¤šà¤¯à¤¨ à¤•à¤°à¥‡à¤‚' : 'Select'}</option>
-                    <option value="FARMER">{isHi ? 'à¤•à¤¿à¤¸à¤¾à¤¨ (Farmer)' : 'Farmer'}</option>
-                    <option value="STUDENT">{isHi ? 'à¤›à¤¾à¤¤à¥à¤° (Student)' : 'Student'}</option>
-                    <option value="VENDOR">{isHi ? 'à¤°à¥‡à¤¹à¤¡à¤¼à¥€-à¤ªà¤Ÿà¤°à¥€ à¤µà¥‡à¤‚à¤¡à¤° (Street Vendor)' : 'Street Vendor'}</option>
-                    <option value="DAILY_WAGE_WORKER">{isHi ? 'à¤¦à¥ˆà¤¨à¤¿à¤• à¤®à¤œà¤¦à¥‚à¤° (Daily Wage Worker)' : 'Daily Wage Worker'}</option>
-                    <option value="OTHER">{isHi ? 'à¤…à¤¨à¥à¤¯ (Other)' : 'Other'}</option>
+                    <option value="">{isHi ? 'चयन करें' : 'Select'}</option>
+                    <option value="FARMER">{isHi ? 'किसान (Farmer)' : 'Farmer'}</option>
+                    <option value="STUDENT">{isHi ? 'छात्र (Student)' : 'Student'}</option>
+                    <option value="VENDOR">{isHi ? 'रेहड़ी-पटरी वेंडर (Street Vendor)' : 'Street Vendor'}</option>
+                    <option value="DAILY_WAGE_WORKER">{isHi ? 'दैनिक मजदूर (Daily Wage Worker)' : 'Daily Wage Worker'}</option>
+                    <option value="OTHER">{isHi ? 'अन्य (Other)' : 'Other'}</option>
                   </select>
                 </div>
 
                 <div>
                   <label className="block text-xs font-semibold text-civic-text mb-1">
-                    {isHi ? 'à¤µà¤¾à¤°à¥à¤·à¤¿à¤• à¤ªà¤¾à¤°à¤¿à¤µà¤¾à¤°à¤¿à¤• à¤†à¤¯ (â‚¹)' : 'Annual Household Income (â‚¹)'}
+                    {isHi ? 'वार्षिक पारिवारिक आय (₹)' : 'Annual Household Income (₹)'}
                   </label>
                   <input
                     type="number"
@@ -403,10 +403,10 @@ export default function SchemeDetailPage() {
                   <span>
                     {isEvaluating
                       ? isHi
-                        ? 'à¤œà¤¾à¤‚à¤š à¤¹à¥‹ à¤°à¤¹à¥€ à¤¹à¥ˆ...'
+                        ? 'जांच हो रही है...'
                         : 'Evaluating...'
                       : isHi
-                      ? 'à¤®à¥‡à¤°à¥€ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤œà¤¾à¤‚à¤šà¥‡à¤‚'
+                      ? 'मेरी पात्रता जांचें'
                       : 'Evaluate Eligibility'}
                   </span>
                 </button>
@@ -427,19 +427,19 @@ export default function SchemeDetailPage() {
                     {evaluationResult.status === 'POTENTIALLY_ELIGIBLE' && (
                       <div className="bg-[#EAF4EE] text-[#1B6A47] p-3 rounded-lg border border-[#C8E6D3] text-xs font-bold flex items-center gap-2">
                         <CheckCircle2 className="w-4 h-4 shrink-0 text-[#1B6A47]" />
-                        <span>{isHi ? 'à¤¬à¤§à¤¾à¤ˆ! à¤†à¤ª à¤‡à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤‚à¤­à¤¾à¤µà¤¿à¤¤ à¤ªà¤¾à¤¤à¥à¤° à¤¹à¥ˆà¤‚à¥¤' : 'You appear POTENTIALLY ELIGIBLE!'}</span>
+                        <span>{isHi ? 'बधाई! आप इस योजना के लिए संभावित पात्र हैं।' : 'You appear POTENTIALLY ELIGIBLE!'}</span>
                       </div>
                     )}
                     {evaluationResult.status === 'NOT_ELIGIBLE' && (
                       <div className="bg-[#FCEEEE] text-[#8E3030] p-3 rounded-lg border border-[#F4C7C7] text-xs font-bold flex items-center gap-2">
                         <XCircle className="w-4 h-4 shrink-0 text-[#8E3030]" />
-                        <span>{isHi ? 'à¤†à¤ª à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨ à¤®à¥‡à¤‚ à¤‡à¤¸ à¤¯à¥‹à¤œà¤¨à¤¾ à¤•à¥€ à¤¶à¤°à¥à¤¤à¥‹à¤‚ à¤•à¥‹ à¤ªà¥‚à¤°à¤¾ à¤¨à¤¹à¥€à¤‚ à¤•à¤°à¤¤à¥‡à¥¤' : 'You are currently NOT ELIGIBLE.'}</span>
+                        <span>{isHi ? 'आप वर्तमान में इस योजना की शर्तों को पूरा नहीं करते।' : 'You are currently NOT ELIGIBLE.'}</span>
                       </div>
                     )}
                     {evaluationResult.status === 'NEEDS_INFORMATION' && (
                       <div className="bg-[#FCF5E8] text-[#9E6714] p-3 rounded-lg border border-[#F5DFB5] text-xs font-bold flex items-center gap-2">
                         <HelpCircle className="w-4 h-4 shrink-0 text-[#9E6714]" />
-                        <span>{isHi ? 'à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤°à¥à¤§à¤¾à¤°à¤£ à¤•à¥‡ à¤²à¤¿à¤ à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€ à¤šà¤¾à¤¹à¤¿à¤à¥¤' : 'NEEDS ADDITIONAL INFORMATION.'}</span>
+                        <span>{isHi ? 'पात्रता निर्धारण के लिए अतिरिक्त जानकारी चाहिए।' : 'NEEDS ADDITIONAL INFORMATION.'}</span>
                       </div>
                     )}
                   </div>
@@ -447,7 +447,7 @@ export default function SchemeDetailPage() {
                   {explanationText && (
                     <div className="text-xs text-civic-text bg-civic-ivory border border-civic-border rounded-lg p-3 leading-relaxed whitespace-pre-line font-normal">
                       <span className="font-bold text-civic-forest block mb-1">
-                        {isHi ? 'à¤¨à¤¿à¤¯à¤®-à¤†à¤§à¤¾à¤°à¤¿à¤¤ à¤¸à¥à¤ªà¤·à¥à¤Ÿà¥€à¤•à¤°à¤£:' : 'Grounded Explanation:'}
+                        {isHi ? 'नियम-आधारित स्पष्टीकरण:' : 'Grounded Explanation:'}
                       </span>
                       {explanationText}
                     </div>
@@ -458,7 +458,7 @@ export default function SchemeDetailPage() {
               {/* Authority Disclaimer Note */}
               <div className="mt-4 pt-3 border-t border-civic-border text-[11px] text-civic-muted leading-tight">
                 {isHi
-                  ? 'à¤…à¤‚à¤¤à¤¿à¤® à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤°à¥à¤£à¤¯ à¤¸à¤‚à¤¬à¤‚à¤§à¤¿à¤¤ à¤…à¤§à¤¿à¤•à¥ƒà¤¤ à¤®à¤‚à¤¤à¥à¤°à¤¾à¤²à¤¯ à¤¯à¤¾ à¤¨à¥‹à¤¡à¤² à¤à¤œà¥‡à¤‚à¤¸à¥€ à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤¨à¤¿à¤°à¥à¤§à¤¾à¤°à¤¿à¤¤ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾à¤¤à¤¾ à¤¹à¥ˆà¥¤'
+                  ? 'अंतिम पात्रता निर्णय संबंधित अधिकृत मंत्रालय या नोडल एजेंसी द्वारा निर्धारित किया जाता है।'
                   : 'Final eligibility determination is subject to document verification by the administering ministry/authority.'}
               </div>
             </div>

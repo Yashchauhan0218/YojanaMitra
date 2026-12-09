@@ -44,7 +44,7 @@ export default function SchemeCard({ scheme }: SchemeCardProps) {
             <span>
               {scheme.level === 'CENTRAL'
                 ? isHi
-                  ? 'à¤•à¥‡à¤‚à¤¦à¥à¤°à¥€à¤¯ à¤¸à¤°à¤•à¤¾à¤°'
+                  ? 'केंद्रीय सरकार'
                   : 'Central Gov'
                 : scheme.state || 'State'}
             </span>
@@ -71,7 +71,7 @@ export default function SchemeCard({ scheme }: SchemeCardProps) {
           <div className="bg-civic-ivory border border-civic-border rounded-lg p-3 mb-4">
             <div className="text-[11px] font-bold uppercase tracking-wider text-civic-forest flex items-center gap-1.5 mb-1">
               <CheckCircle2 className="w-3.5 h-3.5 text-civic-green" />
-              <span>{isHi ? 'à¤ªà¥à¤°à¤®à¤¾à¤£à¤¿à¤¤ à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤²à¤¾à¤­' : 'Verified Benefit'}</span>
+              <span>{isHi ? 'प्रमाणित सरकारी लाभ' : 'Verified Benefit'}</span>
             </div>
             <p className="text-xs text-civic-text font-medium line-clamp-2 leading-relaxed">
               {benefits}
@@ -84,12 +84,12 @@ export default function SchemeCard({ scheme }: SchemeCardProps) {
           <div className="text-xs text-civic-muted flex items-center gap-2 pt-1">
             <span className="font-medium text-civic-text flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-civic-green" />
-              {scheme.criteria.length} {isHi ? 'à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾ à¤¨à¤¿à¤¯à¤®' : 'Criteria Rules'}
+              {scheme.criteria.length} {isHi ? 'पात्रता नियम' : 'Criteria Rules'}
             </span>
-            <span>â€¢</span>
+            <span>•</span>
             <span className="flex items-center gap-1">
               <Calendar className="w-3 h-3 text-civic-muted" />
-              {isHi ? 'à¤†à¤§à¤¿à¤•à¤¾à¤°à¤¿à¤• à¤—à¤œà¤Ÿ à¤¸à¥‡ à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¿à¤¤' : 'Official Guidelines'}
+              {isHi ? 'आधिकारिक गजट से सत्यापित' : 'Official Guidelines'}
             </span>
           </div>
         )}
@@ -103,7 +103,7 @@ export default function SchemeCard({ scheme }: SchemeCardProps) {
           rel="noopener noreferrer"
           className="text-civic-muted hover:text-civic-forest flex items-center gap-1 font-medium transition"
         >
-          <span>{isHi ? 'à¤¸à¤°à¤•à¤¾à¤°à¥€ à¤ªà¥‹à¤°à¥à¤Ÿà¤²' : 'Official Portal'}</span>
+          <span>{isHi ? 'सरकारी पोर्टल' : 'Official Portal'}</span>
           <ExternalLink className="w-3 h-3" />
         </a>
 
@@ -111,7 +111,7 @@ export default function SchemeCard({ scheme }: SchemeCardProps) {
           href={`/schemes/${encodeURIComponent(scheme.code || scheme.id)}`}
           className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-civic-forest hover:bg-civic-green text-white font-semibold text-xs transition"
         >
-          <span>{isHi ? 'à¤µà¤¿à¤µà¤°à¤£ à¤µ à¤ªà¤¾à¤¤à¥à¤°à¤¤à¤¾' : 'View Details'}</span>
+          <span>{isHi ? 'विवरण व पात्रता' : 'View Details'}</span>
           <ChevronRight className="w-3.5 h-3.5" />
         </Link>
       </div>
